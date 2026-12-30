@@ -1,7 +1,7 @@
 """Narasi Libra-TTS: naskah.json -> narasi.wav + timing.json (batas shot dan waktu tiap kata dari pendengaran ulang Whisper).
 Pakai: <venv-suara>/python tools/suara.py videos/<nama>
 'sambung' = kalimat pembuka yang ikut diucapkan lalu dipotong, supaya intonasi akhir mengalir ke detik 0."""
-import sys, json, re, pathlib, difflib, numpy as np, soundfile as sf
+import sys, json, re, hashlib, pathlib, difflib, numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
 from libra_tts import LibraTTS
 d = pathlib.Path(sys.argv[1]); D = json.loads((d/'naskah.json').read_text('utf8')); V = D['suara']
@@ -33,15 +33,19 @@ for no, b in enumerate(D['baris'], 1):
     parts = [p.strip() for p in b['teks'].split('|')]; assert len(parts) == len(b['shot']), b
     ref = [w for p in parts for w in p.split()]; sam = b.get('sambung', ''); ucap = ' '.join(parts+([sam] if sam else [])); best = None
     for x, y in D.get('lafal', {}).items(): ucap = ucap.replace(x, y)
-    for sd in range(V['ambil']):
+    # kalimat yang tidak berubah diambil dari simpanan, jadi revisi naskah hanya merekam ulang kalimat yang diganti
+    sp = d/'cek'/'suara'/(hashlib.md5(json.dumps([ucap, V], sort_keys=True).encode()).hexdigest()+'.npz'); sp.parent.mkdir(parents=True, exist_ok=True); ada = sp.exists()
+    for sd in range(0 if ada else V['ambil']):
         x = rapat(np.asarray(L.synthesize(ucap, voice=V['nama'], lang='id', style=V['gaya'], pace=V['pace'], seed=sd), np.float32)); hw = dengar(x)
         a, r = cocok(ref+sam.split(), hw, len(x)/sr)
         if best is None or r > best[0]+.004: best = (r, sd, x, a, ' '.join(h.word.strip() for h in hw))
         if r > .995: break
-    r, sd, x, a, h = best; print(f'{no:2d} cocok {r:.3f} take {sd} | {h}', flush=True)
-    if sam:
+    if ada: z = np.load(sp); x = z['x']; a = [float(q) for q in z['a']]; print(f'{no:2d} dari simpanan', flush=True)
+    else: r, sd, x, a, h = best; print(f'{no:2d} cocok {r:.3f} take {sd} | {h}', flush=True)
+    if sam and not ada:
         c = int(a[len(ref)]*sr); rg = range(max(300, c-int(.1*sr)), min(len(x)-300, c+int(.06*sr)), 48); c = min(rg, key=lambda i: np.abs(x[i-150:i+150]).mean()); x = x[:c].copy(); q = int(.008*sr); x[-q:] *= np.linspace(1, 0, q)
     a = a[:len(ref)]+[len(x)/sr]; x = x/np.sqrt((x[np.abs(x) > .01]**2).mean())*.12
+    if not ada: np.savez(sp, x=x, a=np.array(a))
     k = 0
     for p, s in zip(parts, b['shot']): shots.append({'id': s, 'a': round(t+a[k], 3)}); k += len(p.split())
     for i, w in enumerate(ref): kata.append({'w': w, 'a': round(t+a[i], 3), 'b': round(t+a[i+1], 3)})

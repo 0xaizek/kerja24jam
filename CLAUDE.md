@@ -9,7 +9,7 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 4. **Gambar**: `latar.js` (lokasi dan benda) dan `shots.js` (satu fungsi per shot).
 5. **Periksa**: `bash cek.sh <nama> semua .05,.5,.95` lalu LIHAT `lembar.jpg`. Perbaiki dan ulangi sampai bersih.
 6. **Audio**: `suara_efek.json` + `tools/audio.py` (otomatis -14 LUFS).
-7. **Preview**: `node tools/render.mjs <nama> video videos/<nama>/preview.mp4 .5`, lalu `tools/cek_ulang.py`. Kirim naskah + preview. TUNGGU persetujuan.
+7. **Preview**: `node tools/render.mjs <nama> video videos/<nama>/preview.mp4 .5`, lalu `~/.short-tinta/Scripts/python.exe tools/cek_ulang.py`. Kirim naskah + preview. TUNGGU persetujuan.
 8. **Final**: perintah yang sama dengan `final.mp4 1`. Periksa `ffprobe`, frame hitam, dan frame macet (`freezedetect`).
 
 ## Pola (Ricks Clips, dipelajari dari gambar dan teks videonya)
@@ -20,7 +20,10 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 - Ambil polanya saja. Jangan menyalin karakter atau naskah.
 
 ## Gaya gambar
-Kartun lukisan 2D: kantor bercahaya hangat, bayangan daun di dinding, wajah sangat ekspresif, bidang bayangan tegas, tekstur kuas. Cahaya selalu dari kiri atas.
+**Gaya aktif: stickman 3D** (pilihan Aizek, 30 Des 2026): `"mesin": "3d"` di naskah.json, mesin di `engine3d/` (three.js, satuan METER, y ke atas). Kepala bulat besar, badan dan anggota badan tipis, garis tepi hitam, bayangan dua tingkat. Tokoh dan benda ada di `latar.js` tiap video.
+Gaya lama: kartun lukisan 2D di `engine/` (satuan cm), dipakai `videos/gaji-1-miliar`. Aturan ukuran di bawah berlaku untuk keduanya; hanya satuannya berbeda.
+- Nominal harus masuk akal untuk karyawan Indonesia (mis. budget Rp5 juta, minta Rp20 juta), bukan angka fantastis.
+- Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (oranye lawan biru), kondisi awal sama, dan hasil yang berbeda.
 
 ## Masuk akal
 - Satuan cm, lantai y=0, y ke atas negatif. Orang 170-175 cm, meja 74, dudukan 46.
@@ -36,3 +39,9 @@ Kartun lukisan 2D: kantor bercahaya hangat, bayangan daun di dinding, wajah sang
 - Tetes cairan dengan kilau di tengah terlihat seperti biji kopi: pakai bentuk tetes tanpa kilau.
 - Benda terangkat dengan pegas bisa lepas dari tangan: pakai `easeOut` untuk benda yang dipegang.
 - Setelah animasi selesai kamera harus tetap bergerak, kalau tidak shot terbaca macet.
+
+## Jebakan 3D
+- Dua tokoh berhadapan di layar 9:16: jarak kepala maks 1,4 m, `dua()` di shots.js sudah pas. Kepala menoleh ke kamera sekitar .7 rad.
+- Kartu besar diangkat dengan tangan yang jauh dari kamera, supaya lengan tidak menutupi wajah. Jangkauan lengan hanya .62 m.
+- Kamera di dalam benda (sekat, tangga) membuat layar hitam karena garis tepi digambar dari sisi dalam.
+- Wajah gelap kalau cahaya datang dari belakang kepala: beri `dari` khusus pada shot close-up.
