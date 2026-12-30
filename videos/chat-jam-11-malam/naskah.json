@@ -1,0 +1,107 @@
+{
+ "judul": "Bos Chat Jam 11 Malam, Dia Langsung Panik",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Pengantin ini membuka laptop di pelaminan, | karena bosnya baru saja kirim pesan, | jam sebelas malam!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Isinya cuma, tolong cek laporan ya. | Dia langsung keringat dingin, | takut dianggap malas kalau tidak cepat balas.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Teman kantornya dapat pesan yang sama. | Dia baca, dia senyum, | lalu dia tidur.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Besok paginya, keduanya dipanggil bos. | Siapa yang kena marah?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebelum itu, lihat delapan percobaan ini. | Lebih dari empat ribu orang ikut, | ada yang jadi pengirim, ada yang jadi penerima email kerja.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Di salah satu percobaan, penerima merasa harus cepat balas, nilainya tiga koma enam. | Padahal harapan pengirimnya, cuma dua koma enam!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, yang bikin panik itu, tebakanmu sendiri.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat alarm motor yang bunyinya kencang, | padahal yang lewat, cuma kucing.",
+   "shot": [
+    "s17a",
+    "s17b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu, siapa yang dimarahi? | Tidak ada! | Bosnya malah bingung, kok semalam dibalas?",
+   "shot": [
+    "s18",
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau ragu, tanya, ini perlu malam ini? | Sepakati jam balas dengan atasanmu, | dan kalau kamu yang kirim, tulis, tidak mendesak ya.",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sayangnya, dia baru tahu semua itu, setelah",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0,
+   "sambung": "pengantin ini membuka laptop di pelaminan"
+  }
+ ]
+}

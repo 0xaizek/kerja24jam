@@ -1,0 +1,108 @@
+{
+ "judul": "Dia Ngaku Perfeksionis, HRD Malah Ilfeel",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Pelamar ini dijatuhkan ke lubang, | cuma karena satu jawaban, | padahal dia yakin jawabannya paling aman!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "HRD bertanya, apa kelemahan terbesarmu? | Dia jawab, saya terlalu perfeksionis. | Kedengarannya rendah hati, padahal pamer.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Lalu masuk pelamar kedua. | Dia jawab, saya gugup bicara di depan orang banyak, | jadi tiap minggu saya latihan presentasi.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Kursinya cuma satu. | Siapa yang diterima?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Sebelum dijawab, lihat penelitian ini. | Sekitar tiga ratus orang menilai tiga macam ucapan. | Ada yang mengeluh, ada yang pamer, ada yang pamer sambil mengeluh.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Hasilnya, yang mengeluh dapat empat koma dua. | Yang pamer terang-terangan, empat koma nol. | Yang pamer sambil mengeluh, paling rendah, tiga koma tiga!",
+   "shot": [
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Soalnya, orang merasa dia tidak tulus.",
+   "shot": [
+    "s18"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Ibarat beli motor bekas, | penjualnya bilang, kekurangannya cuma terlalu irit. | Kamu malah curiga, kan?",
+   "shot": [
+    "s18a",
+    "s18b",
+    "s18c"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Jadi, kursinya untuk siapa? | Untuk yang berani jujur!",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "Sebut kelemahan yang nyata, | ceritakan cara kamu memperbaikinya, | dan jangan pilih keahlian inti pekerjaan itu.",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.173
+  },
+  {
+   "teks": "HRD menekan tombol merah, dan itulah kenapa",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0,
+   "sambung": "pelamar ini dijatuhkan ke lubang"
+  }
+ ]
+}

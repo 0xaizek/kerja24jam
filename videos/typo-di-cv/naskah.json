@@ -1,0 +1,107 @@
+{
+ "judul": "Satu CV, Beberapa Typo, Interview Melayang",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "HRD ini tertawa sampai memukul meja, | gara-gara satu baris di CV, | katanya sangat teliti, tapi ketikannya salah!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang punya CV ini yakin sekali. | Dia kirim ke lima puluh perusahaan, | dan tidak pernah membacanya ulang.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Pelamar lain, kemampuannya sama. | Bedanya, dia baca ulang tiga kali sebelum kirim.",
+   "shot": [
+    "s07",
+    "s08"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Cuma satu yang dipanggil interview. | Separah apa sih, efek salah ketik?",
+   "shot": [
+    "s09",
+    "s10"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Empat ratus empat puluh lima perekrut di Belgia diuji. | Mereka menilai banyak CV, | ada yang bersih, ada yang salah ketik.",
+   "shot": [
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua salah ketik, | peluang interview turun tujuh persen poin. | Lima salah ketik, turun delapan belas persen poin!",
+   "shot": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, perekrut tidak cuma melihat ejaannya. | Mereka menebak, orang ini kurang teliti.",
+   "shot": [
+    "s17",
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat beli nasi goreng, lalu ada rambut di piringnya, | kamu langsung ragu sama dapurnya.",
+   "shot": [
+    "s18a",
+    "s18b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, yang dipanggil interview, | ya CV yang bersih.",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Baca CV-mu keras-keras, pelan-pelan. | Minta satu teman mengeceknya, | dan jangan kirim waktu kamu mengantuk.",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sementara itu, CV yang satunya baru dibuka, dan",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0,
+   "sambung": "HRD ini tertawa sampai memukul meja"
+  }
+ ]
+}

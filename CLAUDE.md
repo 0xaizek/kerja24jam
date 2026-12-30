@@ -34,6 +34,13 @@ Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh 
 - Nominal harus masuk akal untuk karyawan Indonesia (mis. budget Rp5 juta, minta Rp20 juta), bukan angka fantastis.
 - Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (biru = maskot yang keliru, oranye = yang benar), kondisi awal sama, dan hasil yang berbeda.
 
+## Kit adegan (mulai dari sini untuk video baru)
+- `engine3d/kit.js` berisi tokoh, lokasi, gerak tangan, raut wajah, dan pembuat adegan: `solo`, `duo`, `trio`, `pegang` (kartu atau `hp`), `wawancara`, `kerja`, `besar`, `batang`, `ramai`. Benda perumpamaan: `motor`, `kucing`, `bolaKaki`, `gawang`, lokasi `LOK.lapangan`.
+- Yang wajib dibuat khusus tiap video: `pembuka(tau)` (shot pertama dan terakhir memakai fungsi yang sama) dan adegan perumpamaannya. Contoh ringkas: `videos/kelemahan-perfeksionis/shots.js`.
+- Tiap video memuat satu kalimat "Ibarat ..." dengan benda sehari-hari, tepat setelah alasan utamanya.
+- Beberapa video sekaligus: jalankan suara di latar belakang, lalu `bash tools/antre.sh <log suara> <nama...>`. LIHAT `cek/akhir.jpg` sebelum mengirim. Tahap preview hanya boleh dilewati kalau Aizek memintanya.
+- Nilai grafik memakai ukuran sumber; jangan memberi nama batang yang mengubah arti penelitian (mis. "sebelum/sesudah" untuk perbandingan dua kelompok).
+
 ## Masuk akal
 - Satuan cm, lantai y=0, y ke atas negatif. Orang 170-175 cm, meja 74, dudukan 46.
 - Kaki di lantai; tangan memakai IK ke posisi benda. Benda jatuh memakai g = 981 cm/s^2.

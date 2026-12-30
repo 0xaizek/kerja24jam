@@ -1,0 +1,107 @@
+{
+ "judul": "Paling Rajin Bantu, Paling Lama Naik Jabatan",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini mengangkat tujuh kardus sendirian, | sementara temannya naik jabatan, | padahal dia yang paling rajin di kantor!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Pesan makan siang, dia. | Catat rapat, dia. | Urus ulang tahun bos, dia lagi.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya cuma pegang satu proyek besar, | dan menolak sisanya dengan sopan.",
+   "shot": [
+    "s07",
+    "s08"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Akhir tahun, bos membuka catatan promosi. | Nama siapa yang ada di sana?",
+   "shot": [
+    "s09",
+    "s10"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebelum dibuka, lihat survei di kampus Amerika ini. | Empat puluh delapan dosen ditanya, | tugas mana yang bikin orang naik jabatan.",
+   "shot": [
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hampir sembilan dari sepuluh menjawab, | tugas inti, yaitu penelitian. | Bukan jadi panitia ini dan itu!",
+   "shot": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tugas bantu-bantu memang berguna buat kantor, | tapi jarang dihitung buat kariermu.",
+   "shot": [
+    "s17",
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat main bola, kamu sibuk memungut bola yang keluar, | yang diingat orang, tetap yang mencetak gol.",
+   "shot": [
+    "s18a",
+    "s18b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dan di catatan bos, | namanya memang tidak ada.",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, cari tahu tugas mana yang dinilai. | Usulkan tugas bantu-bantu digilir, | dan kalau diminta lagi, tanya, proyek mana yang boleh ditunda?",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia mau protes, tapi tangannya penuh, karena",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0,
+   "sambung": "karyawan ini mengangkat tujuh kardus sendirian"
+  }
+ ]
+}

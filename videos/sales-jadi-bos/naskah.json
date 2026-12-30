@@ -1,0 +1,105 @@
+{
+ "judul": "Sales Terbaik Jadi Bos, Timnya Malah Anjlok",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Bos baru ini menelepon pakai tiga telepon, | sementara timnya cuma menonton, | padahal dia sales terbaik di kantor!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bulan lalu, dia menjual paling banyak, | jadi dia langsung diangkat jadi bos. | Dia pikir, memimpin itu tinggal jualan lebih keras.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Di tim sebelah, bos barunya beda. | Jualannya biasa saja, | tapi dia terbiasa kerja bareng dan mengajari orang.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Setahun kemudian, tim siapa yang menang?",
+   "shot": [
+    "s10"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti memeriksa data dua ratus empat belas perusahaan. | Lebih dari seribu lima ratus sales naik jadi bos.",
+   "shot": [
+    "s11",
+    "s12"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hasilnya, kalau penjualan lama si bos dua kali lipat, | penjualan timnya malah turun tujuh setengah persen!",
+   "shot": [
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, jago jualan dan jago memimpin, | itu dua keahlian yang berbeda.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat striker terbaik diangkat jadi pelatih, | tapi dia malah ikut lari mengejar bola.",
+   "shot": [
+    "s16a",
+    "s16b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, yang menang, | tim si bos yang biasa saja.",
+   "shot": [
+    "s17",
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau mau naik jabatan, latihan mengajar dari sekarang. | Dampingi satu teman sampai dia bisa, | dan jangan kerjakan semuanya sendiri.",
+   "shot": [
+    "s19",
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Si sales terbaik belum sadar juga, makanya",
+   "shot": [
+    "s22"
+   ],
+   "jeda": 0,
+   "sambung": "bos baru ini menelepon pakai tiga telepon"
+  }
+ ]
+}

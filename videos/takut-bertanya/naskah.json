@@ -1,0 +1,106 @@
+{
+ "judul": "Takut Kelihatan Bodoh, Dia Diam 3 Hari",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini sembunyi di dalam kardus, | setiap kali bosnya lewat, | cuma karena dia takut bertanya!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tugasnya susah, dan dia tidak paham. | Tapi dia bilang, aman, Bos! | Tiga hari berlalu, layarnya masih kosong.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya dapat tugas yang sama susahnya. | Hari pertama, dia datang ke senior, | dan bertanya, boleh minta saran?",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Menurutmu, siapa yang kelihatan lebih pintar?",
+   "shot": [
+    "s10"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lihat percobaan ini. | Seratus tujuh puluh mahasiswa dapat pesan dari pasangannya. | Sebagian cuma disapa, sebagian dimintai saran.",
+   "shot": [
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hasilnya, yang meminta saran, | justru dinilai lebih kompeten!",
+   "shot": [
+    "s14",
+    "s15"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, orang yang dimintai saran berpikir, | wah, dia pintar, dia tahu harus tanya ke siapa.",
+   "shot": [
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat tersesat di jalan, yang malu bertanya muter tiga jam, | yang bertanya, sampai dalam lima menit.",
+   "shot": [
+    "s17a",
+    "s17b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tapi ada syaratnya. | Ini berlaku untuk tugas yang susah, bukan yang gampang.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, coba sendiri dulu sebentar. | Tanya ke orang yang memang ahli, | dan bawa pertanyaan yang jelas, bukan cuma, ini gimana?",
+   "shot": [
+    "s20",
+    "s21",
+    "s22"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hari ketiga, bosnya datang lagi, dan seperti biasa,",
+   "shot": [
+    "s23"
+   ],
+   "jeda": 0,
+   "sambung": "karyawan ini sembunyi di dalam kardus"
+  }
+ ]
+}

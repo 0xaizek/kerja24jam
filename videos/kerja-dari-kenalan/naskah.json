@@ -1,0 +1,106 @@
+{
+ "judul": "Dapat Kerja dari Orang yang Hampir Dia Lupakan",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Pencari kerja ini berlutut di depan sahabatnya, | minta dicarikan kerja, | padahal sahabatnya juga menganggur!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia sudah tanya lima teman dekatnya. | Jawabannya sama semua, | karena mereka tahu lowongan yang itu-itu saja.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya coba cara lain. | Dia kirim pesan ke kenalan lama, | yang sudah dua tahun tidak mengobrol.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Siapa yang duluan dapat kerja?",
+   "shot": [
+    "s10"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "LinkedIn pernah mengujinya, | ke lebih dari dua puluh juta orang, selama lima tahun. | Sebagian disarankan teman dekat, sebagian kenalan jauh.",
+   "shot": [
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hasilnya, kenalan yang tidak terlalu dekat, | lebih sering berujung pekerjaan baru!",
+   "shot": [
+    "s14",
+    "s15"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, teman dekat ada di lingkaran yang sama. | Kenalan jauh membawa kabar dari lingkaran lain.",
+   "shot": [
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat mancing, kolam ini sudah dipancing berlima, | kolam sebelah, ikannya masih banyak.",
+   "shot": [
+    "s17a",
+    "s17b"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tapi jangan orang asing juga. | Yang terbaik itu, kenal sedikit, dan punya beberapa teman yang sama.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, pilih tiga kenalan lama. | Sapa dulu, tanya kabarnya, | baru tanya, di tempatmu ada lowongan?",
+   "shot": [
+    "s20",
+    "s21",
+    "s22"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya sudah mulai kerja hari Senin, sementara",
+   "shot": [
+    "s23"
+   ],
+   "jeda": 0,
+   "sambung": "pencari kerja ini berlutut di depan sahabatnya"
+  }
+ ]
+}
