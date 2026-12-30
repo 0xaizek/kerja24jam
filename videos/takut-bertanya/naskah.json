@@ -17,7 +17,7 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Tugasnya susah, dan dia tidak paham. | Tapi dia bilang, aman, Bos! | Tiga hari berlalu, layarnya masih kosong.",
@@ -26,7 +26,7 @@
     "s05",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Temannya dapat tugas yang sama susahnya. | Hari pertama, dia datang ke senior, | dan bertanya, boleh minta saran?",
@@ -35,14 +35,14 @@
     "s08",
     "s09"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Menurutmu, siapa yang kelihatan lebih pintar?",
    "shot": [
     "s10"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Lihat percobaan ini. | Seratus tujuh puluh mahasiswa dapat pesan dari pasangannya. | Sebagian cuma disapa, sebagian dimintai saran.",
@@ -51,7 +51,7 @@
     "s12",
     "s13"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Hasilnya, yang meminta saran, | justru dinilai lebih kompeten!",
@@ -59,15 +59,15 @@
     "s14",
     "s15"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
-   "teks": "Soalnya, orang yang dimintai saran berpikir, | wah, dia pintar, dia tahu harus tanya ke siapa.",
+   "teks": "Soalnya, orang yang dimintai saran berpikir, | wah, dia pintar, dia tahu siapa yang harus ditanya.",
    "shot": [
     "s16",
     "s17"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Ibarat tersesat di jalan, yang malu bertanya muter tiga jam, | yang bertanya, sampai dalam lima menit.",
@@ -75,7 +75,7 @@
     "s17a",
     "s17b"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Tapi ada syaratnya. | Ini berlaku untuk tugas yang susah, bukan yang gampang.",
@@ -83,7 +83,7 @@
     "s18",
     "s19"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Jadi, coba sendiri dulu sebentar. | Tanya ke orang yang memang ahli, | dan bawa pertanyaan yang jelas, bukan cuma, ini gimana?",
@@ -92,7 +92,7 @@
     "s21",
     "s22"
    ],
-   "jeda": 0.12
+   "jeda": 0.169
   },
   {
    "teks": "Hari ketiga, bosnya datang lagi, dan seperti biasa,",

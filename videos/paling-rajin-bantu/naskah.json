@@ -17,16 +17,17 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
-   "teks": "Pesan makan siang, dia. | Catat rapat, dia. | Urus ulang tahun bos, dia lagi.",
+   "teks": "Pesan makan siang, dia. | Catat rapat, dia. | Pasang galon, dia. | Urus ulang tahun bos, dia lagi.",
    "shot": [
     "s04",
     "s05",
+    "s05a",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Temannya cuma pegang satu proyek besar, | dan menolak sisanya dengan sopan.",
@@ -34,7 +35,7 @@
     "s07",
     "s08"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Akhir tahun, bos membuka catatan promosi. | Nama siapa yang ada di sana?",
@@ -42,7 +43,7 @@
     "s09",
     "s10"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Sebelum dibuka, lihat survei di kampus Amerika ini. | Empat puluh delapan dosen ditanya, | tugas mana yang bikin orang naik jabatan.",
@@ -51,7 +52,7 @@
     "s12",
     "s13"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Hampir sembilan dari sepuluh menjawab, | tugas inti, yaitu penelitian. | Bukan jadi panitia ini dan itu!",
@@ -60,7 +61,7 @@
     "s15",
     "s16"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Tugas bantu-bantu memang berguna buat kantor, | tapi jarang dihitung buat kariermu.",
@@ -68,7 +69,7 @@
     "s17",
     "s18"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Ibarat main bola, kamu sibuk memungut bola yang keluar, | yang diingat orang, tetap yang mencetak gol.",
@@ -76,7 +77,7 @@
     "s18a",
     "s18b"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Dan di catatan bos, | namanya memang tidak ada.",
@@ -84,7 +85,7 @@
     "s19",
     "s20"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Jadi, cari tahu tugas mana yang dinilai. | Usulkan tugas bantu-bantu digilir, | dan kalau diminta lagi, tanya, proyek mana yang boleh ditunda?",
@@ -93,7 +94,7 @@
     "s22",
     "s23"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Dia mau protes, tapi tangannya penuh, karena",

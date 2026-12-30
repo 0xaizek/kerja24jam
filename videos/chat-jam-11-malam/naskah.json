@@ -17,7 +17,7 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Isinya cuma, tolong cek laporan ya. | Dia langsung keringat dingin, | takut dianggap malas kalau tidak cepat balas.",
@@ -26,7 +26,7 @@
     "s05",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Teman kantornya dapat pesan yang sama. | Dia baca, dia senyum, | lalu dia tidur.",
@@ -35,7 +35,7 @@
     "s08",
     "s09"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Besok paginya, keduanya dipanggil bos. | Siapa yang kena marah?",
@@ -43,7 +43,7 @@
     "s10",
     "s11"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Sebelum itu, lihat delapan percobaan ini. | Lebih dari empat ribu orang ikut, | ada yang jadi pengirim, ada yang jadi penerima email kerja.",
@@ -52,22 +52,24 @@
     "s13",
     "s14"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
-   "teks": "Di salah satu percobaan, penerima merasa harus cepat balas, nilainya tiga koma enam. | Padahal harapan pengirimnya, cuma dua koma enam!",
+   "teks": "Di salah satu percobaan, | penerima merasa harus cepat balas, | nilainya tiga koma enam. | Padahal harapan pengirimnya, cuma dua koma enam!",
    "shot": [
+    "s14a",
+    "s14b",
     "s15",
     "s16"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Jadi, yang bikin panik itu, tebakanmu sendiri.",
    "shot": [
     "s17"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Ibarat alarm motor yang bunyinya kencang, | padahal yang lewat, cuma kucing.",
@@ -75,7 +77,7 @@
     "s17a",
     "s17b"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Lalu, siapa yang dimarahi? | Tidak ada! | Bosnya malah bingung, kok semalam dibalas?",
@@ -84,7 +86,7 @@
     "s19",
     "s20"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Kalau ragu, tanya, ini perlu malam ini? | Sepakati jam balas dengan atasanmu, | dan kalau kamu yang kirim, tulis, tidak mendesak ya.",
@@ -93,7 +95,7 @@
     "s22",
     "s23"
    ],
-   "jeda": 0.12
+   "jeda": 0.36
   },
   {
    "teks": "Sayangnya, dia baru tahu semua itu, setelah",

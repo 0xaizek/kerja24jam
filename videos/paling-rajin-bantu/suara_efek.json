@@ -689,6 +689,18 @@
    "bunyi": "bel",
    "g": 0.45,
    "t": 0.6
+  },
+  {
+   "shot": "s05a",
+   "bunyi": "gelembung",
+   "g": 0.35,
+   "t": 0.1
+  },
+  {
+   "shot": "s05a",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
   }
  ]
 }
