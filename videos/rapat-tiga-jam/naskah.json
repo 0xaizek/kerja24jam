@@ -1,0 +1,106 @@
+{
+ "judul": "Rapat 3 Jam Cuma Bahas Warna Map",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Rapat ini sudah tiga jam, | kopinya habis, pesertanya tumbang, | padahal yang dibahas cuma warna map!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ketua rapatnya menyiapkan kursi empuk, | camilan, dan kopi. | Katanya, supaya semua orang betah.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tim sebelah membahas hal yang sama. | Tapi ketuanya menyingkirkan semua kursi. | Semua orang rapat sambil berdiri.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua rapat, satu masalah. | Keputusan siapa yang lebih bagus?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti pernah mengujinya ke lebih dari seratus kelompok. | Sebagian rapat sambil duduk, sebagian sambil berdiri, | dan soalnya sama persis.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Rapat sambil duduk, tiga puluh empat persen lebih lama! | Tapi kualitas keputusannya, ternyata sama saja.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi waktu tambahannya, tidak membuat keputusannya lebih baik.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat mampir ke rumah teman. Kalau ngobrol di depan pagar, sebentar juga selesai. | Kalau sudah duduk di sofa, tahu-tahu sudah malam.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, keputusan siapa yang lebih bagus? | Sama bagusnya, tapi yang berdiri sudah pulang duluan!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Untuk rapat pendek, coba berdiri saja. | Tulis satu pertanyaan yang harus dijawab, | dan sediakan kursi untuk yang tidak kuat berdiri.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sementara itu, di ruangan sebelah,",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Rapat ini sudah tiga jam,"
+  }
+ ]
+}

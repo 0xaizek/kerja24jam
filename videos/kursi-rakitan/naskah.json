@@ -1,0 +1,106 @@
+{
+ "judul": "Bos Jatuh, Dia Malah Bela Kursinya",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Bos ini jatuh dari kursi, | tapi karyawan ini malah membela kursinya, | karena dia sendiri yang merakit!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Semalaman dia merakit kursi itu. | Kakinya miring, dan bautnya sisa tiga. | Tapi di matanya, kursi itu sempurna.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Temannya juga merakit kursi. | Sebelum dipakai, dia memanggil orang lain, | lalu bertanya, apa yang jelek dari kursi ini?",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Dua kursi, dua perakit. | Kursi siapa yang akhirnya dipakai?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Peneliti pernah menyuruh orang melipat kodok dari kertas, | lalu bertanya, kamu mau beli ini berapa? | Orang lain juga ditanya.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Orang lain cuma mau bayar lima sen. | Tapi pembuatnya sendiri, mau bayar dua puluh tiga sen!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Soalnya, yang kita lihat itu capeknya, bukan hasilnya.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Ibarat menyanyi di kamar mandi. | Di telingamu merdu, di telinga tetangga, lain cerita.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Jadi, kursi siapa yang dipakai? | Yang berani bertanya, apa jeleknya!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Laporan dan idemu juga begitu. Minta satu orang mencari kekurangannya. | Simpan semalam, lalu baca lagi. | Dan ajak bosmu ikut merakit idenya, sejak awal.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.326
+  },
+  {
+   "teks": "Kursinya sudah dilem, tapi besoknya,",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Bos ini jatuh dari kursi,"
+  }
+ ]
+}

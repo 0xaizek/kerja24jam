@@ -1,0 +1,106 @@
+{
+ "judul": "Bilang Teman Pemalas, Dia yang Dicap",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini bilang temannya pemalas, | tapi besoknya, | satu kantor malah mengira dia yang pemalas!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Awalnya cuma cerita di meja kopi. | Si itu kerjanya lambat, si itu sering menghilang. | Semua orang mengangguk, jadi dia makin semangat.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya juga suka membicarakan orang. | Bedanya, dia cerita yang bagus-bagus. | Katanya, kerjanya dia rapi sekali!",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua tukang cerita, satu kantor. | Siapa yang akhirnya dicap jelek?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti pernah mengujinya sampai empat kali. | Peserta melihat foto seseorang, yang bercerita tentang orang lain. | Misalnya, dia menendang anak anjing.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Anehnya, sifat kejam itu ikut menempel ke orang yang bercerita! | Padahal, bukan dia pelakunya.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, di kepala pendengar, wajahmu tersimpan bersama kata-katamu.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat mengoles cat hitam ke baju orang lain. | Bajunya memang kotor, tapi tanganmu juga.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang dicap jelek? | Yang paling sering menjelekkan orang!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau ada masalah, bicara langsung ke orangnya. | Sebutkan kejadiannya, bukan sifatnya. | Dan kalau mau membicarakan orang, pilih kebaikannya.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sampai sekarang dia belum sadar, padahal kemarin",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini bilang temannya pemalas,"
+  }
+ ]
+}

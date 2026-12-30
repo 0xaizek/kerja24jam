@@ -1,0 +1,106 @@
+{
+ "judul": "Kurang Satu Kata, Ditolak Satu Antrean",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini ditolak satu antrean, | padahal dia cuma mau fotokopi lima lembar, | gara-gara kurang satu kata!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Rapatnya mulai lima menit lagi. | Dia bilang, permisi, boleh saya duluan? | Semua orang pura-pura tidak dengar.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya datang, sama buru-burunya. | Dia bilang, boleh saya duluan, karena saya ditunggu bos? | Antreannya langsung minggir.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bedanya cuma satu kata, karena. | Tapi, apa alasannya harus bagus?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti pernah mencobanya di mesin fotokopi sungguhan. | Tanpa alasan, yang mau mengalah cuma enam puluh persen. | Dengan alasan buru-buru, naik jadi sembilan puluh empat persen.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu dicoba alasan yang konyol. Karena saya mau fotokopi. | Hasilnya, tetap di atas sembilan puluh persen!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tapi waktu yang difotokopi dua puluh lembar, alasan konyol tidak mempan lagi.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat pinjam uang. Pinjam dua ribu untuk parkir, langsung dikasih. | Pinjam dua juta, pasti ditanya dulu untuk apa.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, apa alasannya harus bagus? | Kalau permintaannya besar, iya!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Waktu minta tolong, selalu sebutkan alasannya. | Minta sekecil mungkin. | Dan pakai alasan yang jujur, karena kalian ketemu tiap hari.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia belum tahu soal ini, makanya",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini ditolak satu antrean,"
+  }
+ ]
+}

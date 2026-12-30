@@ -1,0 +1,106 @@
+{
+ "judul": "Sengaja Tumpahkan Kopi Saat Wawancara",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Pelamar ini sengaja menumpahkan kopi ke bajunya sendiri, | tepat di depan HRD, | supaya dia diterima kerja!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia pernah membaca, orang yang ceroboh itu lebih disukai. | Jadi semalam dia tidak belajar apa-apa. | Dia cuma membawa kopi.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Pelamar kedua belajar tiga malam. | Semua pertanyaan dia jawab dengan lancar, | lalu tangannya menyenggol gelas, dan kopinya tumpah juga.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua pelamar, dua baju kotor. | Siapa yang diterima?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Percobaan seperti ini memang pernah ada. | Mahasiswa mendengar rekaman peserta kuis, | yang menumpahkan kopi ke bajunya sendiri.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau jawabannya hampir benar semua, dia makin disukai. | Tapi kalau jawabannya banyak yang salah, nilainya jatuh sampai di bawah nol!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, salah kecil membuat orang hebat terasa lebih manusiawi.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat sambal. Di atas nasi goreng yang enak, jadi makin mantap. | Di atas nasi yang basi, tetap saja basi.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang diterima? | Yang belajar tiga malam!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Siapkan dulu jawaban dan contoh hasil kerjamu. | Kalau ada yang salah, minta maaf satu kali, | lalu lanjutkan jawabanmu dengan tenang.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Besoknya, di kantor yang lain,",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Pelamar ini sengaja menumpahkan kopi ke bajunya sendiri,"
+  }
+ ]
+}

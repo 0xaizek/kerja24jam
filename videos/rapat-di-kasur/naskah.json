@@ -1,0 +1,106 @@
+{
+ "judul": "Jam 2 Pagi, Kepalanya Masih Rapat",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini sudah di kasur sejak jam sepuluh, | tapi sampai jam dua pagi, | kepalanya masih rapat!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Email belum dibalas. Laporan belum dikirim. | Dia menyuruh otaknya diam. | Tapi tugasnya malah makin ramai.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya punya tugas sebanyak itu juga. | Tapi sebelum tidur, dia duduk lima menit, | dan menulis semua tugasnya untuk besok.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua orang, sama-sama sibuk. | Siapa yang tidur duluan?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti pernah mengukurnya di laboratorium tidur. | Lima puluh tujuh orang disuruh menulis lima menit. | Sebagian menulis tugas yang sudah selesai, sebagian menulis tugas besok.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang menulis tugas selesai, baru tertidur setelah dua puluh lima menit. | Yang menulis tugas besok, cuma enam belas menit!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dan makin rinci daftarnya, makin cepat mereka tertidur.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat menggendong tas berat seharian. | Begitu dititipkan di loker, badanmu baru bisa santai.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang tidur duluan? | Yang menulis daftar!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Taruh kertas dan pulpen di samping kasur. | Tulis yang rinci, misalnya, jam sembilan, kirim laporan. | Lalu tutup bukunya, dan jauhkan HP.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang satunya belum menulis apa-apa, jadi",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini sudah di kasur sejak jam sepuluh,"
+  }
+ ]
+}

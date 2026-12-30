@@ -1,0 +1,106 @@
+{
+ "judul": "Musuh di Kantor Luluh karena Buku",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini memberi musuhnya hadiah tiap hari, | kopi, kue, sampai bunga, | tapi musuhnya malah makin kesal!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sejak rebutan proyek, mereka tidak pernah saling menyapa. | Dia pikir, kalau diberi terus, hatinya pasti luluh. | Ternyata, dia malah dicurigai.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya juga dimusuhi orang yang sama. | Dia tidak memberi apa-apa. | Dia malah bertanya, boleh pinjam bukumu?",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang satu memberi, yang satu meminta. | Siapa yang akhirnya diajak makan siang?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Trik ini pernah dipakai Benjamin Franklin. | Dia meminjam buku langka, dari orang yang tidak suka padanya. | Sejak itu, mereka malah berteman.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu peneliti mengujinya. Peserta yang baru menang uang, diminta mengembalikannya. | Yang diminta langsung oleh penelitinya, justru paling suka pada peneliti itu!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, otak kita mencari alasan. Aku menolong dia, berarti dia baik.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat kucing liar. Baru sekali kamu beri makan, | besoknya malah kamu yang mencarinya.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang diajak makan siang? | Yang pinjam buku!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Minta tolong hal kecil, yang memang dia kuasai. | Tanya langsung, jangan lewat orang lain. | Lalu kembalikan tepat waktu, dan bilang terima kasih.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang satunya masih belum menyerah, lihat saja,",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini memberi musuhnya hadiah tiap hari,"
+  }
+ ]
+}

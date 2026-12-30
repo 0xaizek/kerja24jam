@@ -1,0 +1,106 @@
+{
+ "judul": "Nasib Kerjanya Diserahkan ke Koin",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini menyerahkan nasib kerjanya ke sebuah koin, | kalau keluar gambar, dia berhenti kerja, | dan ini sudah lemparan kedua puluh!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sudah dua tahun dia bingung, pergi atau bertahan. | Tiap kali koinnya menyuruh pergi, | dia lempar sekali lagi.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya juga bingung. | Tapi dia menabung dulu, sambil melamar ke tempat lain, | lalu menentukan satu tanggal untuk memutuskan.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Enam bulan kemudian, mereka bertemu lagi. | Siapa yang lebih bahagia?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Seorang ekonom di Amerika pernah membuat percobaan gila. | Ribuan orang yang bingung, melempar koin untuk keputusan hidupnya. | Pertanyaan paling ramai, haruskah aku berhenti kerja?",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Untuk keputusan besar, yang disuruh berubah oleh koinnya, lebih banyak yang benar-benar berubah. | Dan enam bulan kemudian, rata-rata mereka lebih bahagia!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bisa jadi, kita memang terlalu takut untuk berubah.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat berhenti di lampu merah. Lampunya sudah hijau, | tapi kamu masih diam, karena takut salah belok.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang lebih bahagia? | Yang berani memutuskan!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tapi jangan langsung berhenti malam ini. Siapkan tabungan dulu. | Tentukan tanggal untuk memutuskan. | Lalu lempar koin, dan perhatikan, kamu berharap sisi yang mana.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang satunya masih di tempat yang sama, karena",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini menyerahkan nasib kerjanya ke sebuah koin,"
+  }
+ ]
+}

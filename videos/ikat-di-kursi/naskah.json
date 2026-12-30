@@ -1,0 +1,106 @@
+{
+ "judul": "Dia Ikat Dirinya di Kursi Demi Ide",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini mengikat dirinya ke kursi, | supaya dapat ide, | tapi kertasnya tetap kosong!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Bosnya minta sepuluh ide promosi, sebelum sore. | Menurut dia, ide datang kalau kita duduk diam. | Tiga jam lewat, idenya masih nol.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Temannya malah keluar ruangan. | Dia jalan kaki keliling kantor, | sambil merekam suaranya di HP.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Bosnya melihat, lalu mulai curiga. | Siapa yang idenya lebih banyak?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Peneliti dari Stanford pernah mengujinya. | Orang diminta mencari kegunaan baru dari benda biasa, | sambil duduk, lalu sambil berjalan.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Waktu berjalan, delapan puluh satu persen peserta jadi lebih kreatif! | Ide kreatifnya naik sekitar enam puluh persen.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Yang aneh, jalan di treadmill sambil menghadap tembok kosong pun, tetap manjur.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Ibarat botol saus yang macet. Dilihat terus, tidak keluar. | Digoyang sebentar, baru mengalir.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Jadi, siapa yang idenya lebih banyak? | Yang jalan-jalan!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Kalau buntu, jalan kaki sepuluh menit. | Rekam idemu di HP, jangan cuma diingat. | Lalu duduk lagi, untuk memilih yang terbaik.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.336
+  },
+  {
+   "teks": "Temannya sudah pulang, sementara",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini mengikat dirinya ke kursi,"
+  }
+ ]
+}

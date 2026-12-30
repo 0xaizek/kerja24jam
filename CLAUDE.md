@@ -37,6 +37,7 @@ Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh 
 ## Kit adegan (mulai dari sini untuk video baru)
 - `engine3d/kit.js` berisi tokoh, lokasi, gerak tangan, raut wajah, dan pembuat adegan: `solo`, `duo`, `trio`, `pegang` (kartu atau `hp`), `wawancara`, `kerja`, `besar`, `batang`, `ramai`. Benda perumpamaan: `motor`, `kucing`, `bolaKaki`, `gawang`, lokasi `LOK.lapangan`.
 - `engine3d/benda.js` berisi benda tambahan: `mejaKecil`, `tangga`, `lampuGantung`, `mik`, `topiPilot`, `headset`, `tanaman`, `telepon` + `TELEPON` (HP di telinga), dan gambar `hati`, `nada`, `cahaya`.
+- `engine3d/benda2.js` berisi benda gelombang ketiga: `aliran`, `nodaBaju`, `piring`, `map`, `sofa`, `pagar`, `lilitan`, `treadmill`, `botol`, `buku`, `kado`, `bunga`, `ranjang`, `loker`, `ransel`, `koin`, `lampuLalin`, `kodok`, `fotokopi`, `hpKecil`, `pensil`.
 - Angka di narasi wajib dicek di log suara: "enam puluh enam persen" pernah terdengar 96 persen. Beri kata pengantar ("naik jadi ...") lalu rekam ulang.
 - Motor yang dikendarai: sembunyikan standarnya (`mtr.children.at(-1).visible = false`).
 - Yang wajib dibuat khusus tiap video: `pembuka(tau)` (shot pertama dan terakhir memakai fungsi yang sama) dan adegan perumpamaannya. Contoh ringkas: `videos/kelemahan-perfeksionis/shots.js`.
@@ -56,7 +57,7 @@ Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh 
 ## Jebakan yang pernah terjadi
 - Siku atau lutut menekuk ke dalam: arah IK. Siku dipilih otomatis; kunci dengan `paksa` kalau tangan bergerak melewati dua arah.
 - Lengan menutupi tulisan kartu: gambar kartu di `antar`, pegang di tepi bawah, `bag: true`, dan kecilkan `isi`.
-- Teks narasi di y=1400; kalau menutupi label benda, pakai `capY` (maks 1500).
+- Teks narasi di y=1400; kalau menutupi label benda, pakai `capY` (biasanya 1500, sampai 1640 kalau label atau benda utama ada di bawah).
 - Tetes cairan dengan kilau di tengah terlihat seperti biji kopi: pakai bentuk tetes tanpa kilau.
 - Benda terangkat dengan pegas bisa lepas dari tangan: pakai `easeOut` untuk benda yang dipegang.
 - Setelah animasi selesai kamera harus tetap bergerak, kalau tidak shot terbaca macet.
