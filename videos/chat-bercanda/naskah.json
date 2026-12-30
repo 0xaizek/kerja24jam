@@ -1,0 +1,106 @@
+{
+ "judul": "Chat Bercanda ke Bos, Mejanya Diangkut",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Meja karyawan ini diangkut, | padahal dia masih duduk kerja, | gara-gara satu chat bercanda ke bosnya!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bosnya minta laporan direvisi lagi. | Dia balas, siap Bos, besok saya berhenti saja. | Menurut dia, itu jelas bercanda.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya dapat revisi yang sama. | Dia juga mau bercanda, | tapi dia datang langsung, sambil senyum.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua candaan, satu bos. | Meja siapa yang aman?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lihat percobaan ini dulu. | Orang menyampaikan kalimat serius, dan kalimat menyindir, | lewat suara, dan lewat email.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lewat suara, nadanya tertangkap sekitar tujuh puluh lima persen. | Lewat email, cuma lima puluh enam persen!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Itu hampir sama saja dengan menebak hasil lempar koin.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat kamu kirim lagu, tapi yang sampai cuma liriknya. | Nadanya tertinggal di kepalamu, dan cuma kamu yang mendengarnya.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, meja siapa yang aman? | Yang bercanda langsung!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau lewat chat, tulis maksudmu apa adanya. | Kalau mau bercanda, tunggu sampai ketemu. | Dan kalau ragu, telepon saja dulu sebentar.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bosnya membaca chat itu dengan sangat serius, makanya",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Meja karyawan ini diangkut,"
+  }
+ ]
+}

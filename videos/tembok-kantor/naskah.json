@@ -1,0 +1,106 @@
+{
+ "judul": "Bos Ini Merobohkan Tembok Kantor",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Bos ini merobohkan tembok kantor, | supaya timnya lebih sering ngobrol, | tapi besoknya, kantornya malah jadi sunyi!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Idenya kelihatan masuk akal. | Tidak ada tembok, tidak ada jarak. | Semua orang bisa saling lihat, dari pagi sampai sore.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bos tim sebelah tidak merobohkan apa-apa. | Dia cuma menyiapkan satu meja kopi, | dan satu ruangan yang tenang.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebulan kemudian, obrolannya dihitung. | Tim siapa yang lebih akrab?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua peneliti pernah mengukurnya di kantor sungguhan. | Lima puluh dua karyawan memakai alat pencatat obrolan, | sebelum dan sesudah sekatnya dibuka.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hasilnya, ngobrol langsung turun tujuh puluh dua persen! | Email malah naik lima puluh enam persen.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, kalau terus dilihat orang, kita malah ingin menyendiri.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat disuruh karaoke di tengah mal, | semua orang melihat, kamu malah diam.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, tim siapa yang lebih akrab? | Yang punya meja kopi!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau kantormu terbuka, cari ruangan kecil untuk bicara. | Sepakati jam tenang, | dan ajak ngobrol di meja kopi, bukan di meja kerja.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bos yang satunya belum menyerah, besoknya",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Bos ini merobohkan tembok kantor,"
+  }
+ ]
+}

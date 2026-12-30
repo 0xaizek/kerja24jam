@@ -1,0 +1,36 @@
+== panggil-bos-mama
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 511.74it/s]
+ 1 cocok 0.919 take 1 | Karyawan ini ke kantor pakai kantong kertas di kepala, gara -gara kemarin di rapat, dia salah panggil bosnya. Mama!
+ 2 cocok 0.875 take 0 | Semua orang tertawa 2 detik, tapi di kepalanya, kejadian itu diputar terus, sampai jam 3 pagi.
+ 3 cocok 1.000 take 0 | Temannya, minggu lalu lebih parah. Dia memanggil bosnya, sayang. Dia minta maaf, ikut tertawa, lalu lanjut kerja.
+ 4 cocok 1.000 take 0 | Sekarang, satu kantor ditanya, siapa yang masih diingat?
+ 5 cocok 0.944 take 0 | Dulu ada percobaan di kampus Amerika. Mahasiswa disuruh pakai kaos yang memalukan, lalu masuk ke ruangan penuh orang.
+ 6 cocok 1.000 take 1 | Mereka menebak, hampir separuh orang bakal ingat kausnya. Ternyata kurang dari seperempat.
+ 7 cocok 1.000 take 0 | Soalnya, semua orang sudah sibuk memikirkan dirinya sendiri, bukan kamu.
+ 8 cocok 0.741 take 1 | Ibarat jerawat satu dihidung, rasanya sebesar bola, padahal teman musibuk dengan jerawatnya sendiri.
+ 9 cocok 0.824 take 0 | Jadi siapa yang masih diingat, dua -duanya sudah dilupakan?
+10 cocok 1.000 take 0 | Kalau salah ngomong, perbaiki saat itu juga. Tertawa sebentar. Minta maaf satu kali saja, lalu kembali ke pekerjaanmu.
+11 cocok 1.000 take 0 | Sekarang semua orang baru menoleh karena karyawan ini ke kantor pakai kantong kertas di kepala.
+durasi 58.01
+s01:2.7 s02:1.7 s03:2.0 s04:1.9 s05:2.9 s06:1.5 s07:2.1 s08:2.0 s09:1.9 s10:1.3 s11:2.3 s12:1.4 s13:2.4 s14:2.3 s15:1.9 s16:3.4 s17:2.0 s18:4.3 s19:2.9 s20:2.5 s21:1.7 s22:1.9 s23:2.5 s24:2.6 s25:1.8 s26:2.2
+== chat-bercanda
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 758.69it/s]
+ 1 cocok 0.839 take 0 | Meja karyawan ini diangkut, padahal dia masih duduk kerja, gara -gara satu cat bercanda ke bosnya.
+ 2 cocok 0.833 take 0 | Bossnya minta laporan direvisi lagi, dia balas, siap boss besok saya racing saja, menurut dia itu jelas bercanda.
+ 3 cocok 1.000 take 0 | Temannya dapat revisi yang sama, dia juga mau bercanda, tapi dia datang langsung sambil senyum.
+ 4 cocok 0.875 take 2 | Dua candaan, satu bos, siapa yang menjannya aman?
+ 5 cocok 1.000 take 0 | Lihat percobaan ini dulu, orang menyampaikan kalimat serius dan kalimat menyindir lewat suara dan lewat email.
+ 6 cocok 0.714 take 0 | lewat suara, nadanya tertangkap sekitar 75 persen, lewat email cuma 56 persen.
+ 7 cocok 1.000 take 2 | Itu hampir sama saja dengan menebak hasil lempar koin.
+ 8 cocok 1.000 take 1 | Ibarat kamu kirim lagu, tapi yang sampai cuma liriknya, nadanya tertinggal di kepalamu.
+ 9 cocok 0.875 take 0 | Jadi siapa yang mijanya aman, yang bercanda langsung?
+10 cocok 0.950 take 0 | Kalau lewat chat tulis maksudmu apa adanya, kalau mau bercanda tunggu sampai ketemu, dan kalau ragu, telefon saja dulu sebentar.
+11 cocok 0.917 take 3 | Bosnya membaca cat itu dengan sangat serius. Makanya, meja karyawan ini diangkut.
+durasi 56.85
+s01:1.7 s02:1.5 s03:2.8 s04:2.2 s05:3.2 s06:2.2 s07:1.7 s08:1.3 s09:2.3 s10:1.8 s11:1.4 s12:1.5 s13:3.0 s14:2.2 s15:3.6 s16:2.4 s17:3.0 s18:3.1 s19:1.8 s20:2.2 s21:1.2 s22:2.6 s23:2.2 s24:2.6 s25:3.4
+== janji-tiga-hari
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<?, ?it/s]
+ 1 cocok 0.950 take 0 | Karyawan ini pasang tenda di kantor. Sudah dua minggu dia tidak pulang. Padahal dia janji ke Boss, tiga hari beres.
+ 2 cocok 1.000 take 0 | Waktu bos bertanya, kapan selesai? Dia membayangkan semuanya lancar, tidak ada revisi, tidak ada listrik mati, tidak ada yang sakit.
+ 3 cocok 0.875 take 0 | Temannya dapat tugas yang sama. Dia membuka catan proyek yang lama, lalu menjawab 10 hari bos.
+ 4 cocok 0.875 take 0 | Bossnya sempat cemberut, tapi siapa yang akhirnya dipuji?

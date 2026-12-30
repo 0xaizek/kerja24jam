@@ -1,0 +1,107 @@
+{
+ "judul": "Dia Panggil Bosnya \"Mama\" di Rapat",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini ke kantor pakai kantong kertas di kepala, | gara-gara kemarin di rapat, | dia salah panggil bosnya, Mama!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Semua orang tertawa dua detik. | Tapi di kepalanya, kejadian itu diputar terus, | sampai jam tiga pagi.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Temannya, minggu lalu lebih parah. | Dia memanggil bosnya, sayang. | Dia minta maaf, ikut tertawa, | lalu lanjut kerja.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09",
+    "s10"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Sekarang, satu kantor ditanya. | Siapa yang masih diingat?",
+   "shot": [
+    "s11",
+    "s12"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Dulu ada percobaan di kampus Amerika. | Mahasiswa disuruh pakai kaus yang memalukan, | lalu masuk ke ruangan penuh orang.",
+   "shot": [
+    "s13",
+    "s14",
+    "s15"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Mereka menebak, hampir separuh orang bakal ingat kausnya. | Ternyata, kurang dari seperempat!",
+   "shot": [
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Soalnya, semua orang sudah sibuk memikirkan dirinya sendiri, bukan kamu.",
+   "shot": [
+    "s18"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Ibarat jerawat satu di hidung, rasanya sebesar bola, | padahal temanmu sibuk dengan jerawatnya sendiri.",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Jadi, siapa yang masih diingat? | Dua-duanya sudah dilupakan!",
+   "shot": [
+    "s21",
+    "s22"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Kalau salah ngomong, perbaiki saat itu juga. | Tertawa sebentar, minta maaf satu kali saja, | lalu kembali ke pekerjaanmu.",
+   "shot": [
+    "s23",
+    "s24",
+    "s25"
+   ],
+   "jeda": 0.359
+  },
+  {
+   "teks": "Sekarang semua orang baru menoleh, karena",
+   "shot": [
+    "s26"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini ke kantor pakai kantong kertas di kepala,"
+  }
+ ]
+}

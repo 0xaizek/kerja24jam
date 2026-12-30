@@ -1,0 +1,693 @@
+{
+ "musik": [
+  {
+   "dari": "s01",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s02",
+   "akor": [
+    [
+     38,
+     45,
+     53,
+     57
+    ]
+   ],
+   "tenaga": 0.8,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s03",
+   "akor": [
+    [
+     40,
+     47,
+     56,
+     59
+    ]
+   ],
+   "tenaga": 0.6,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s04",
+   "akor": [
+    [
+     45,
+     52,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s05",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s06",
+   "akor": [
+    [
+     38,
+     45,
+     53,
+     57
+    ]
+   ],
+   "tenaga": 0.8,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s07",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s08",
+   "akor": [
+    [
+     43,
+     50,
+     55,
+     59
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s09",
+   "akor": [
+    [
+     48,
+     52,
+     55,
+     64
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s10",
+   "akor": [
+    [
+     38,
+     45,
+     53,
+     57
+    ]
+   ],
+   "tenaga": 0.8,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s11",
+   "akor": [
+    [
+     40,
+     47,
+     56,
+     59
+    ]
+   ],
+   "tenaga": 0.6,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s12",
+   "akor": [
+    [
+     45,
+     52,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s13",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s14",
+   "akor": [
+    [
+     38,
+     45,
+     53,
+     57
+    ]
+   ],
+   "tenaga": 0.8,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s15",
+   "akor": [
+    [
+     40,
+     47,
+     56,
+     59
+    ]
+   ],
+   "tenaga": 0.6,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s16",
+   "akor": [
+    [
+     45,
+     52,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s17",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s18",
+   "akor": [
+    [
+     38,
+     45,
+     53,
+     57
+    ]
+   ],
+   "tenaga": 0.8,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s19",
+   "akor": [
+    [
+     40,
+     47,
+     56,
+     59
+    ]
+   ],
+   "tenaga": 0.6,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s20",
+   "akor": [
+    [
+     45,
+     52,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  },
+  {
+   "dari": "s21",
+   "akor": [
+    [
+     48,
+     52,
+     55,
+     64
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s22",
+   "akor": [
+    [
+     45,
+     52,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s23",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s24",
+   "akor": [
+    [
+     43,
+     50,
+     55,
+     59
+    ]
+   ],
+   "tenaga": 0.5,
+   "mode": "tenang"
+  },
+  {
+   "dari": "s25",
+   "akor": [
+    [
+     41,
+     48,
+     57,
+     60
+    ]
+   ],
+   "tenaga": 0.7,
+   "mode": "tegang"
+  }
+ ],
+ "efek": [
+  {
+   "shot": "s01",
+   "bunyi": "boom",
+   "g": 0.5,
+   "t": 0.1
+  },
+  {
+   "shot": "s01",
+   "bunyi": "clank",
+   "g": 0.25,
+   "t": 0.12
+  },
+  {
+   "shot": "s01",
+   "bunyi": "clank",
+   "g": 0.2,
+   "t": 0.8
+  },
+  {
+   "shot": "s01",
+   "bunyi": "clank",
+   "g": 0.2,
+   "t": 1.5
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.1
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.25
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.4
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.55
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.8
+  },
+  {
+   "shot": "s02",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.95
+  },
+  {
+   "shot": "s02",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s03",
+   "bunyi": "bel",
+   "g": 0.35,
+   "t": 0.05
+  },
+  {
+   "shot": "s03",
+   "bunyi": "boom",
+   "g": 0.4,
+   "t": 0.2
+  },
+  {
+   "shot": "s04",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s04",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s05",
+   "bunyi": "bel",
+   "g": 0.3,
+   "t": 0.1
+  },
+  {
+   "shot": "s05",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.4
+  },
+  {
+   "shot": "s06",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s06",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s07",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s07",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s08",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s08",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s09",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s09",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s10",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s10",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s11",
+   "bunyi": "boom",
+   "g": 0.5,
+   "t": 0
+  },
+  {
+   "shot": "s11",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.6
+  },
+  {
+   "shot": "s11",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 1.1
+  },
+  {
+   "shot": "s12",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s12",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s13",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s13",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s14",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s14",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s15",
+   "bunyi": "naik",
+   "g": 0.32,
+   "t": 0.1,
+   "s": 0.8
+  },
+  {
+   "shot": "s15",
+   "bunyi": "boom",
+   "g": 0.4,
+   "t": 0.85
+  },
+  {
+   "shot": "s16",
+   "bunyi": "naik",
+   "g": 0.32,
+   "t": 0.2,
+   "s": 0.9
+  },
+  {
+   "shot": "s16",
+   "bunyi": "boom",
+   "g": 0.6,
+   "t": 1.05
+  },
+  {
+   "shot": "s17",
+   "bunyi": "clank",
+   "g": 0.2,
+   "t": 0.1
+  },
+  {
+   "shot": "s17",
+   "bunyi": "clank",
+   "g": 0.2,
+   "t": 1.35
+  },
+  {
+   "shot": "s17",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.4
+  },
+  {
+   "shot": "s18",
+   "bunyi": "bel",
+   "g": 0.2,
+   "t": 0.1
+  },
+  {
+   "shot": "s18",
+   "bunyi": "bel",
+   "g": 0.2,
+   "t": 0.5
+  },
+  {
+   "shot": "s18",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s19",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s19",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.3
+  },
+  {
+   "shot": "s20",
+   "bunyi": "boom",
+   "g": 0.5,
+   "t": 0
+  },
+  {
+   "shot": "s20",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 0.6
+  },
+  {
+   "shot": "s20",
+   "bunyi": "tik",
+   "g": 0.3,
+   "t": 1.1
+  },
+  {
+   "shot": "s21",
+   "bunyi": "letus",
+   "g": 0.55,
+   "t": 0
+  },
+  {
+   "shot": "s21",
+   "bunyi": "bel",
+   "g": 0.45,
+   "t": 0.1
+  },
+  {
+   "shot": "s22",
+   "bunyi": "whoosh",
+   "g": 0.35,
+   "t": 0
+  },
+  {
+   "shot": "s22",
+   "bunyi": "bel",
+   "g": 0.25,
+   "t": 0.3
+  },
+  {
+   "shot": "s23",
+   "bunyi": "whoosh",
+   "g": 0.35,
+   "t": 0
+  },
+  {
+   "shot": "s23",
+   "bunyi": "bel",
+   "g": 0.25,
+   "t": 0.3
+  },
+  {
+   "shot": "s24",
+   "bunyi": "whoosh",
+   "g": 0.35,
+   "t": 0
+  },
+  {
+   "shot": "s24",
+   "bunyi": "bel",
+   "g": 0.25,
+   "t": 0.3
+  },
+  {
+   "shot": "s25",
+   "bunyi": "clank",
+   "g": 0.2,
+   "t": 0.6
+  }
+ ]
+}

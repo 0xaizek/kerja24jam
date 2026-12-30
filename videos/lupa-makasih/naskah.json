@@ -1,0 +1,107 @@
+{
+ "judul": "Tertimbun Kertas, Tidak Ada yang Menolong",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini tertimbun kertas di kantor, | semua temannya melihat, | tapi tidak ada yang mau menolong!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Padahal minggu lalu, mereka membantunya sampai malam. | Laporannya selesai, dia langsung pulang begitu saja. | Dia lupa satu kata.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya juga pernah dibantu. | Besoknya, dia kirim satu pesan pendek. | Makasih ya, datamu kemarin menolong banget.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Minggu ini, dua-duanya butuh bantuan lagi. | Siapa yang ditolong duluan?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lihat percobaan ini. | Mahasiswa membantu orang asing memperbaiki surat lamarannya. | Sebagian dibalas biasa, sebagian dibalas terima kasih.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu, ada orang lain yang minta tolong. | Yang dibalas biasa, tiga puluh dua persen mau membantu. | Yang diberi terima kasih, enam puluh enam persen!",
+   "shot": [
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, ucapan itu bikin orang merasa dirinya berguna.",
+   "shot": [
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat menyiram tanaman, airnya cuma segelas. | Tapi kalau kamu lupa terus, lama-lama tanamannya layu.",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang ditolong duluan? | Yang bilang makasih!",
+   "shot": [
+    "s21",
+    "s22"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ucapkan di hari yang sama. | Sebut bantuannya apa, jangan cuma makasih. | Dan sebut namanya di depan bos.",
+   "shot": [
+    "s23",
+    "s24",
+    "s25"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia baru ingat kata itu sekarang, waktu",
+   "shot": [
+    "s26"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini tertimbun kertas di kantor,"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "judul": "Janji 3 Hari Beres, Dia Kemah di Kantor",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini pasang tenda di kantor, | sudah dua minggu dia tidak pulang, | padahal dia janji ke bos, tiga hari beres!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Waktu bos bertanya, kapan selesai? | Dia membayangkan semuanya lancar. | Tidak ada revisi, tidak ada listrik mati, tidak ada yang sakit.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya dapat tugas yang sama. | Dia membuka catatan proyek yang lama, | lalu menjawab, sepuluh hari, Bos.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bosnya sempat cemberut. | Tapi siapa yang akhirnya dipuji?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti pernah bertanya ke tiga puluh tujuh mahasiswa, | kapan skripsimu selesai? | Tebakan mereka, sekitar tiga puluh empat hari.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kenyataannya, hampir lima puluh enam hari! | Yang selesai sesuai tebakannya, tidak sampai sepertiga.",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat lihat peta, katanya cuma sepuluh menit. | Padahal kunci motormu belum ketemu, dan lampunya merah semua.",
+   "shot": [
+    "s17",
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang dipuji? | Yang janji sepuluh hari, lalu selesai di hari kesembilan!",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebelum janji, lihat proyek terakhirmu makan berapa hari. | Tambah cadangan untuk revisi, | dan kabari bos sebelum telat, bukan sesudahnya.",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sementara itu, lampu kantor masih menyala, karena",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini pasang tenda di kantor,"
+  }
+ ]
+}

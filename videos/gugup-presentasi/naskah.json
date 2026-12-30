@@ -1,0 +1,108 @@
+{
+ "judul": "Dikira Gempa, Ternyata Lutut Orang Presentasi",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Satu kantor mengira ada gempa, | padahal itu cuma lutut karyawan ini, | yang sebentar lagi presentasi!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jantungnya berdebar, tangannya dingin. | Dia bilang ke dirinya sendiri, tenang, tenang. | Makin disuruh tenang, dia makin gemetar.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya juga gugup. | Jantungnya berdebar sama kencangnya, tangannya juga dingin. | Tapi dia bilang, aku semangat!",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua orang, dua kalimat yang berbeda. | Siapa yang presentasinya lebih meyakinkan?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Peneliti dari Harvard pernah mencobanya. | Orang disuruh berpidato, dan disuruh karaoke, | setelah mengucapkan satu kalimat pendek.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang bilang, aku semangat, pidatonya dinilai lebih meyakinkan, | daripada yang bilang, aku tenang. | Nyanyinya juga lebih bagus!",
+   "shot": [
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, gugup dan semangat itu mirip. | Jantungnya sama-sama berdebar, napasnya sama-sama cepat.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat motor yang sedang ngebut, direm mendadak malah oleng. | Lebih gampang kalau diarahkan saja ke jalan yang benar.",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang lebih meyakinkan? | Yang bilang, aku semangat!",
+   "shot": [
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebelum maju, ucapkan, aku semangat. | Hafalkan kalimat pertamamu saja, | lalu lihat satu wajah yang ramah.",
+   "shot": [
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sayangnya, dia masih menyuruh dirinya tenang, sampai",
+   "shot": [
+    "s27"
+   ],
+   "jeda": 0.12,
+   "sambung": "Satu kantor mengira ada gempa,"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "judul": "Mata Diselotip Supaya Tidak Ngantuk",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini menahan matanya pakai selotip, | supaya tidak ketiduran jam dua siang, | sementara temannya tidur, dan bosnya diam saja!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia pikir, karyawan hebat itu tidak pernah mengantuk. | Jadi dia minum kopi gelas keempat, | dan membaca email yang sama lima kali.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya beda. | Di jam istirahat, dia pasang alarm, | lalu tidur sebentar di kursi.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jam tiga sore, ada angka penting yang harus dicek. | Siapa yang salah hitung?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "NASA pernah menguji ini ke dua puluh satu pilot. | Di penerbangan panjang, sebagian boleh tidur bergantian. | Rata-rata, tidurnya cuma dua puluh enam menit.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Menjelang mendarat, yang tidak tidur, enam kali menunjukkan tanda mengantuk. | Yang sempat tidur, tidak sampai tiga kali!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat HP yang baterainya tinggal lima persen. | Kamu bisa paksa pakai terus, atau isi dulu sebentar.",
+   "shot": [
+    "s17",
+    "s18"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang salah hitung? | Yang matanya diselotip!",
+   "shot": [
+    "s19",
+    "s20"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Pakai jam istirahatmu, bukan jam kerja. | Pasang alarm dua puluh menit. | Dan kalau tiap hari mengantuk, perbaiki tidur malammu.",
+   "shot": [
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Tapi dia masih gengsi, jadi",
+   "shot": [
+    "s24"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini menahan matanya pakai selotip,"
+  }
+ ]
+}

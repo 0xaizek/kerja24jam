@@ -1,0 +1,106 @@
+{
+ "judul": "8 Orang, 1 Lampu, Tetap Gelap",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Delapan orang ini disuruh memasang satu lampu, | sudah satu jam, | dan lampunya tetap mati!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ketua timnya yakin sekali. | Makin banyak orang, makin cepat selesai. | Jadi dia memanggil semua orang yang kebetulan lewat.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Di ruangan sebelah, lampunya juga mati. | Yang datang cuma dua orang. | Satu pegang tangga, satu pasang lampu.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ruangan mana yang terang duluan? | Dan kenapa yang delapan orang macet?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jawabannya ada di percobaan tarik tambang zaman dulu. | Sendirian, satu orang menarik sekitar enam puluh tiga kilo. | Lalu, delapan orang menarik bersama.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Harusnya, lima ratus kilo lebih. | Ternyata, cuma dua ratus empat puluh delapan kilo!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Artinya, tiap orang cuma mengeluarkan separuh tenaganya.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat makan bareng, lalu tagihannya datang. | Semua pura-pura melihat HP, menunggu orang lain yang bayar duluan.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, kenapa lampunya tetap mati? | Semua mengira, orang lain yang membawa lampunya!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Kalau kerja tim, tulis siapa mengerjakan apa. | Satu tugas, satu nama. | Dan kalau cukup berdua, jangan panggil delapan.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Yang dua orang sudah pulang, sementara",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Delapan orang ini disuruh memasang satu lampu,"
+  }
+ ]
+}

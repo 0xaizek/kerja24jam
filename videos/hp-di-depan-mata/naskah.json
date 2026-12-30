@@ -1,0 +1,106 @@
+{
+ "judul": "HP Digantung di Depan Mata",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.12,
+ "mesin": "3d",
+ "baris": [
+  {
+   "teks": "Karyawan ini menggantung HP di depan matanya, | supaya tidak ada satu chat pun yang terlewat, | padahal dari pagi, kerjaannya belum mulai!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Setiap HP bunyi, dia langsung buka. | Grup kantor, grup alumni, promo ongkir. | Baru mengetik satu kalimat, HP-nya bunyi lagi.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Temannya dapat chat yang sama banyaknya. | Tapi dia cuma membukanya tiga kali. | Pagi, siang, dan sore.",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jam lima sore, siapa yang sudah selesai? | Dan siapa yang paling capek?",
+   "shot": [
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Di Kanada, seratus dua puluh empat orang pernah mencobanya. | Satu minggu, boleh buka email sesukanya. | Satu minggu lagi, dibatasi tiga kali sehari.",
+   "shot": [
+    "s12",
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Hasilnya, di minggu yang dibatasi, | stres mereka lebih rendah!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, tiap kali pindah perhatian, kepalamu harus mulai dari awal lagi.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Ibarat memasak, tapi tiap satu menit kamu lari membuka pintu. | Masakannya gosong, kamunya capek.",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, siapa yang pulang duluan? | Yang buka chat tiga kali!",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Matikan bunyi grup yang tidak penting. | Tentukan tiga waktu khusus untuk membalas. | Kalau darurat, minta orang menelepon.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dia sebenarnya mau coba, tapi takut ketinggalan, makanya",
+   "shot": [
+    "s25"
+   ],
+   "jeda": 0.12,
+   "sambung": "Karyawan ini menggantung HP di depan matanya,"
+  }
+ ]
+}
