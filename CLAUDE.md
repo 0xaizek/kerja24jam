@@ -20,8 +20,8 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 - Ambil polanya saja. Jangan menyalin karakter atau naskah.
 
 ## Gaya gambar
-**Gaya aktif: stickman 3D** (pilihan Aizek, 30 Des 2026): `"mesin": "3d"` di naskah.json, mesin di `engine3d/` (three.js, satuan METER, y ke atas). Kepala bulat besar, badan dan anggota badan tipis, garis tepi hitam, bayangan dua tingkat. Tokoh dan benda ada di `latar.js` tiap video.
-Gaya lama: kartun lukisan 2D di `engine/` (satuan cm), dipakai `videos/gaji-1-miliar`. Aturan ukuran di bawah berlaku untuk keduanya; hanya satuannya berbeda.
+**Gaya aktif: kartun lukisan 2D** (dipilih lagi oleh Aizek, 30 Des 2026): mesin di `engine/` (Canvas 2D, satuan cm). Contoh terbaru: `videos/gaji-20-juta-lukis`. Jangan isi kunci `mesin` di naskah.json.
+Stickman 3D (`"mesin": "3d"`, `engine3d/`, satuan meter) sudah dicoba di `videos/gaji-20-juta` dan DITOLAK karena gayanya kurang bagus. Pakai hanya kalau Aizek memintanya.
 - Nominal harus masuk akal untuk karyawan Indonesia (mis. budget Rp5 juta, minta Rp20 juta), bukan angka fantastis.
 - Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (oranye lawan biru), kondisi awal sama, dan hasil yang berbeda.
 
@@ -39,6 +39,9 @@ Gaya lama: kartun lukisan 2D di `engine/` (satuan cm), dipakai `videos/gaji-1-mi
 - Tetes cairan dengan kilau di tengah terlihat seperti biji kopi: pakai bentuk tetes tanpa kilau.
 - Benda terangkat dengan pegas bisa lepas dari tangan: pakai `easeOut` untuk benda yang dipegang.
 - Setelah animasi selesai kamera harus tetap bergerak, kalau tidak shot terbaca macet.
+
+- Benda bertulisan yang dipegang dari depan: pakai `bawa()` di shots.js (badan, lalu benda, lalu jari `bag: true`), jari di tepi luar kartu.
+- Layar belah: pakai `belah()` + `garisBelah()`, dan gambar meja di tiap belahan supaya badan tidak terlihat terpotong.
 
 ## Jebakan 3D
 - Dua tokoh berhadapan di layar 9:16: jarak kepala maks 1,4 m, `dua()` di shots.js sudah pas. Kepala menoleh ke kamera sekitar .7 rad.
