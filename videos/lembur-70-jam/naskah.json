@@ -1,0 +1,107 @@
+{
+ "judul": "Dia Lembur 70 Jam, yang Naik Jabatan Malah Temannya",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.16,
+ "baris": [
+  {
+   "teks": "Karyawan ini tidur pakai mata palsu, | dan bosnya malah bangga, | karena dia lembur sampai tujuh puluh jam seminggu!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Teman semejanya cuma kerja empat puluh delapan jam. | Jam lima dia pulang, | dan hari Minggu selalu libur.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu bos menyiapkan satu surat promosi, | untuk yang hasil kerjanya paling banyak. | Siapa yang dapat?",
+   "shot": [
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Awalnya, si tukang lembur unggul jauh. | Tapi makin malam, kerjanya makin kacau. | Salah ketik, salah kirim, besoknya diulang lagi.",
+   "shot": [
+    "s10",
+    "s11",
+    "s12"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Sebelum dihitung, lihat pabrik peluru di Inggris ini. | Waktu Perang Dunia Pertama, jam kerja dan hasil pekerjanya dicatat.",
+   "shot": [
+    "s13",
+    "s14"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadwal tujuh puluh jam tanpa libur, | ternyata kalah tipis dari empat puluh delapan jam!",
+   "shot": [
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Dua puluh dua jam tambahan itu, hilang begitu saja.",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Lalu, surat promosinya untuk siapa? | Untuk yang pulang jam lima!",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Soalnya, badan yang capek tetap hadir, tapi hasilnya tidak. | Dengan jam kerja yang sama pun, minggu tanpa libur hasilnya turun sepuluh persen.",
+   "shot": [
+    "s20",
+    "s21"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Jadi, kerjakan yang terpenting waktu masih segar, | catat hasilmu, bukan jam lemburmu, | dan jaga satu hari libur.",
+   "shot": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "jeda": 0.12
+  },
+  {
+   "teks": "Bosnya akhirnya melihat lebih dekat, | dan baru paham, kenapa",
+   "shot": [
+    "s25",
+    "s26"
+   ],
+   "jeda": 0.03,
+   "sambung": "karyawan ini tidur pakai mata palsu."
+  }
+ ],
+ "mesin": "3d"
+}
