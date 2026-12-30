@@ -1,0 +1,18 @@
+{
+ "judul": "Pelamar Ini Bercanda Minta Gaji 1 Miliar",
+ "suara": {"mesin": "libra", "nama": "jon", "gaya": "excited", "pace": "fast", "ambil": 5},
+ "jeda": 0.16,
+ "baris": [
+  {"teks": "Pelamar ini bercanda minta gaji satu miliar.", "shot": ["s01"], "jeda": 0.12},
+  {"teks": "HRD-nya sampai menyemburkan kopi, | karena anggarannya cuma lima juta!", "shot": ["s02", "s03"], "jeda": 0.2},
+  {"teks": "Sekarang cuma ada dua kemungkinan. Dia diusir, | atau justru dibayar lebih mahal.", "shot": ["s04", "s05"], "jeda": 0.3},
+  {"teks": "Dia buru-buru bilang, cuma bercanda, yang penting adil. | HRD pun tertawa. | Tapi angka satu miliar itu, sudah telanjur masuk ke kepalanya.", "shot": ["s06", "s07", "s08"], "jeda": 0.25},
+  {"teks": "Peneliti di Amerika pernah menguji candaan seperti ini. | Dua ratus enam mahasiswa berperan jadi perekrut. | Pelamarnya sama, gaji lamanya juga sama.", "shot": ["s09", "s10", "s11"], "jeda": 0.2},
+  {"teks": "Bedanya, sebagian mendengar dia bercanda, minta seratus ribu dolar. | Itu tiga kali lipat gaji lamanya!", "shot": ["s12", "s13"], "jeda": 0.2},
+  {"teks": "Harusnya candaan itu diabaikan, kan? | Ternyata, tawaran mereka rata-rata sembilan persen lebih tinggi!", "shot": ["s14", "s15"], "jeda": 0.25},
+  {"teks": "Waktu candaannya jadi satu dolar, | tawarannya malah lebih rendah.", "shot": ["s16", "s17"], "jeda": 0.25},
+  {"teks": "Soalnya, otak kita menempel pada angka pertama, | seperti kapal pada jangkarnya.", "shot": ["s18", "s19"], "jeda": 0.25},
+  {"teks": "Tapi hati-hati, candaan begini bisa menyinggung. | Lebih aman, cari tahu gaji pasaran, | lalu sebut angka realistismu lebih dulu.", "shot": ["s20", "s21", "s22"], "jeda": 0.3},
+  {"teks": "Lalu, bagaimana nasib pelamar tadi? | HRD menaikkan tawarannya, dan merasa menang. | Padahal, angkanya sudah bergeser, sejak", "shot": ["s23", "s24", "s25"], "jeda": 0.03, "sambung": "pelamar ini bercanda minta gaji satu miliar."}
+ ]
+}

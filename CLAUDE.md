@@ -1,0 +1,38 @@
+# Short dunia kerja: aturan kerja
+
+Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentang Employee & Corporate Life: bertahan, berkembang, dan untung di dunia kerja tanpa mengorbankan diri. Penonton: fresh graduate, pencari kerja, karyawan 20-35 tahun.
+
+## Urutan kerja (dua titik berhenti)
+1. **Ide**: 3 ide mengejutkan + judul + sumber yang benar-benar dibuka + 1 rekomendasi. TUNGGU pilihan.
+2. **Naskah** `videos/<nama>/naskah.json` (tanda `|` memecah kalimat menjadi shot) dan `SUMBER.md` (tabel "Di video" / "Di sumber", lalu bagian rekaan).
+3. **Suara**: `<python venv-suara> tools/suara.py videos/<nama>`. Setiap kata harus terdengar benar.
+4. **Gambar**: `latar.js` (lokasi dan benda) dan `shots.js` (satu fungsi per shot).
+5. **Periksa**: `bash cek.sh <nama> semua .05,.5,.95` lalu LIHAT `lembar.jpg`. Perbaiki dan ulangi sampai bersih.
+6. **Audio**: `suara_efek.json` + `tools/audio.py` (otomatis -14 LUFS).
+7. **Preview**: `node tools/render.mjs <nama> video videos/<nama>/preview.mp4 .5`, lalu `tools/cek_ulang.py`. Kirim naskah + preview. TUNGGU persetujuan.
+8. **Final**: perintah yang sama dengan `final.mp4 1`. Periksa `ffprobe`, frame hitam, dan frame macet (`freezedetect`).
+
+## Pola (Ricks Clips, dipelajari dari gambar dan teks videonya)
+- Detik 0: kejadian paling aneh sudah berlangsung. Tanpa salam, logo, atau judul.
+- Taruhan jelas sebelum detik ke-8. Jawabannya ditahan sampai akhir.
+- Shot 2-4 dtk, tiap shot membawa informasi baru. Label di layar cukup untuk memahami cerita tanpa suara.
+- Kalimat terakhir sengaja belum selesai dan disambung kalimat pertama (`sambung` di naskah.json). Shot terakhir memakai fungsi yang sama dengan shot pertama dengan waktu negatif, sehingga gambarnya menyatu.
+- Ambil polanya saja. Jangan menyalin karakter atau naskah.
+
+## Gaya gambar
+Kartun lukisan 2D: kantor bercahaya hangat, bayangan daun di dinding, wajah sangat ekspresif, bidang bayangan tegas, tekstur kuas. Cahaya selalu dari kiri atas.
+
+## Masuk akal
+- Satuan cm, lantai y=0, y ke atas negatif. Orang 170-175 cm, meja 74, dudukan 46.
+- Kaki di lantai; tangan memakai IK ke posisi benda. Benda jatuh memakai g = 981 cm/s^2.
+- Pakaian, arah cahaya, dan kondisi benda sama di semua shot satu lokasi.
+- Grafik dimulai dari nol dan tingginya sebanding dengan angka sumber.
+- Angka rekaan diberi keterangan "contoh" di layar.
+
+## Jebakan yang pernah terjadi
+- Siku atau lutut menekuk ke dalam: arah IK. Siku dipilih otomatis; kunci dengan `paksa` kalau tangan bergerak melewati dua arah.
+- Lengan menutupi tulisan kartu: gambar kartu di `antar`, pegang di tepi bawah, `bag: true`, dan kecilkan `isi`.
+- Teks narasi di y=1400; kalau menutupi label benda, pakai `capY` (maks 1500).
+- Tetes cairan dengan kilau di tengah terlihat seperti biji kopi: pakai bentuk tetes tanpa kilau.
+- Benda terangkat dengan pegas bisa lepas dari tangan: pakai `easeOut` untuk benda yang dipegang.
+- Setelah animasi selesai kamera harus tetap bergerak, kalau tidak shot terbaca macet.

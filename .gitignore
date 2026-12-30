@@ -1,0 +1,9 @@
+node_modules/
+*.mp4
+*.wav
+videos/*/cek/
+__pycache__/
+/*.jpg
+lembar*.jpg
+.claude/
+_a.wav

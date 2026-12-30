@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#222}canvas{height:96vh}</style><body><script type="module">
+import { W, H, mulai, akhiri } from '/engine/lukis.js'; import { kelompok, narasi } from '/engine/teks.js';
+const q = new URLSearchParams(location.search), vid = q.get('v'), k = +(q.get('k') || 1);
+const f = new FontFace('Lilita One', 'url(/node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2)'); await f.load(); document.fonts.add(f);
+const { SHOTS } = await import(`/videos/${vid}/shots.js`), tim = await (await fetch(`/videos/${vid}/timing.json`)).json();
+const out = document.createElement('canvas'); out.width = W * k; out.height = H * k; document.body.append(out); const g = out.getContext('2d'), kel = kelompok(tim.kata);
+window.info = tim; window.frame = t => { const i = Math.max(0, tim.shot.findLastIndex(s => t >= s.a - 1e-6)), s = tim.shot[i], d = s.b - s.a, l = Math.min(t - s.a, d);
+  mulai(g, k); const o = SHOTS[s.id](g, l, l / d, d, t) || {}; akhiri(g, k, t, o); o.over?.(); if (!o.tanpaTeks) narasi(g, kel, t, o.capY); return s.id; };
+window.grab = (t, type = 'image/jpeg', qual = .95) => new Promise(r => { window.frame(t); out.toBlob(async b => { const u = new Uint8Array(await b.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode(...u.subarray(i, i + 32768)); r(btoa(s)); }, type, qual); });
+window.siap = true;
+</script>

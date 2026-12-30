@@ -1,0 +1,11 @@
+# kerja24jam
+
+Pembuat Short animasi dunia kerja. Aturan kerja ada di `CLAUDE.md`.
+
+Alat: Canvas 2D di Edge/Chrome tanpa jendela (gambar), Libra-TTS (suara), numpy (musik dan efek), ffmpeg.
+
+1. `npm install`
+2. Python untuk suara: `libra_tts`, `faster-whisper`, `numpy`, `soundfile`. Python untuk pemeriksaan dan audio: `numpy`, `pillow`, `soundfile`, `faster-whisper`. Jalankan dengan `PYTHONUTF8=1`.
+3. Ikuti urutan kerja di `CLAUDE.md`. Contoh lengkap: `videos/gaji-1-miliar/`.
+
+Video dan suara hasil render tidak disimpan di repo.
