@@ -1,10 +1,11 @@
 // Lokasi dan benda. Kantor: pelamar di x=-.78 menghadap +x, HRD di x=+.78 menghadap -x, meja di tengah. Studio: panggung polos untuk penjelasan.
+import { maskot } from '/engine3d/tokoh.js';
 import { T, V, scene, toon, flat, mesh, banyak, kotak, tabung, lembar, tulis, gambarTekstur, rng, clamp, ss, lerp, pegas } from '/engine3d/panggung.js';
 import { Stickman } from '/engine3d/stickman.js';
 const G = () => { const g = new T.Group(); scene.add(g); return g; };
 const GY = { kulit: 0xf3e7d0, tebal: 1.18, panjang: true, mataBesar: true };
 export const A = new Stickman({ ...GY, baju: 0xf39a14, celana: 0x3d4f74, sepatu: 0xf4f1ea, rambut: 0x33170f, gaya: 'ikal', turtle: true }); // pelamar 1: sweter oranye, rambut ikal
-export const B = new Stickman({ ...GY, baju: 0x4fb0e6, celana: 0x3a4152, rambut: 0x15151b, gaya: 'rapi', dasi: 0x1f3f86, kerah: 0xe9f5ff, kacamata: true }); // pelamar 2: kemeja biru, kacamata
+export const B = maskot(); // pelamar 2: maskot biru, penonton yang masih keliru (hanya menyebut gaji terakhir)
 export const HRD = new Stickman({ ...GY, baju: 0xd01b45, celana: 0x35203c, rambut: 0x4a160f, gaya: 'cepol', dasi: 0xf6ead6, kerah: 0xd01b45, kalung: 0x2f86d6, tutup: true });
 export const E1 = new Stickman({ ...GY, baju: 0xa45fc8, celana: 0x5a4036, rambut: 0x1a1a20, gaya: 'rapi', turtle: true }), E2 = new Stickman({ ...GY, baju: 0x3fb04c, celana: 0x35507a, rambut: 0x6a2f18, gaya: 'rapi', turtle: true });
 export const K1 = new Stickman({ ...GY, baju: 0x25a5a0, celana: 0x2d3552, rambut: 0x4a160f, gaya: 'cepol', turtle: true }), K2 = new Stickman({ ...GY, baju: 0x25a5a0, celana: 0x2d3552, rambut: 0x4a160f, gaya: 'cepol', turtle: true });

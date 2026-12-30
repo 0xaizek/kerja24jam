@@ -10,7 +10,8 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 5. **Periksa**: `bash cek.sh <nama> semua .05,.5,.95` lalu LIHAT `lembar.jpg`. Perbaiki dan ulangi sampai bersih.
 6. **Audio**: `suara_efek.json` + `tools/audio.py` (otomatis -14 LUFS).
 7. **Preview**: `node tools/render.mjs <nama> video videos/<nama>/preview.mp4 .5`, lalu `~/.short-tinta/Scripts/python.exe tools/cek_ulang.py`. Kirim naskah + preview. TUNGGU persetujuan.
-8. **Final**: perintah yang sama dengan `final.mp4 1`. Periksa `ffprobe`, frame hitam, dan frame macet (`freezedetect`).
+8. **Final**: `bash tools/final.sh <nama>` (render, periksa, ganti final lama, buat salinan ringan di bawah 20 MB). LIHAT gambarnya.
+9. **Caption**: SETIAP final selesai, tulis `CAPTION.md` (judul, caption, pertanyaan untuk komentar, sumber dan batasannya, 5 tagar) dan kirim draft-nya bersama video.
 
 ## Branding: maskot biru (WAJIB, permintaan Aizek 30 Des 2026)
 - Maskot muncul di SETIAP video: `maskot()` dari `engine3d/tokoh.js`. Ciri: kaus biru muda berkerah tinggi, lambang "i" biru tua di dada, kacamata bulat tebal, alis tebal, rambut hitam disisir ke samping. Jangan ubah cirinya dan jangan beri ciri ini ke tokoh lain.
