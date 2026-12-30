@@ -17,16 +17,17 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
-   "teks": "Yang punya CV ini yakin sekali. | Dia kirim ke lima puluh perusahaan, | dan tidak pernah membacanya ulang.",
+   "teks": "Yang punya CV ini yakin sekali. | Desainnya bagus, fotonya rapi. | Dia kirim ke lima puluh perusahaan, | dan tidak pernah membacanya ulang.",
    "shot": [
     "s04",
+    "s04a",
     "s05",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Pelamar lain, kemampuannya sama. | Bedanya, dia baca ulang tiga kali sebelum kirim.",
@@ -34,7 +35,7 @@
     "s07",
     "s08"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Cuma satu yang dipanggil interview. | Separah apa sih, efek salah ketik?",
@@ -42,16 +43,16 @@
     "s09",
     "s10"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
-   "teks": "Empat ratus empat puluh lima perekrut di Belgia diuji. | Mereka menilai banyak CV, | ada yang bersih, ada yang salah ketik.",
+   "teks": "Empat ratus empat puluh lima perekrut di Belgia diuji. | Mereka menilai banyak CV, | ada yang rapi, ada yang salah ketik.",
    "shot": [
     "s11",
     "s12",
     "s13"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Dua salah ketik, | peluang interview turun tujuh persen poin. | Lima salah ketik, turun delapan belas persen poin!",
@@ -60,7 +61,7 @@
     "s15",
     "s16"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Soalnya, perekrut tidak cuma melihat ejaannya. | Mereka menebak, orang ini kurang teliti.",
@@ -68,7 +69,7 @@
     "s17",
     "s18"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Ibarat beli nasi goreng, lalu ada rambut di piringnya, | kamu langsung ragu sama dapurnya.",
@@ -76,7 +77,7 @@
     "s18a",
     "s18b"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Jadi, yang dipanggil interview, | ya CV yang bersih.",
@@ -84,16 +85,16 @@
     "s19",
     "s20"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
-   "teks": "Baca CV-mu keras-keras, pelan-pelan. | Minta satu teman mengeceknya, | dan jangan kirim waktu kamu mengantuk.",
+   "teks": "Baca CV kamu dengan suara keras, pelan-pelan. | Minta satu teman mengeceknya, | dan jangan kirim waktu kamu mengantuk.",
    "shot": [
     "s21",
     "s22",
     "s23"
    ],
-   "jeda": 0.12
+   "jeda": 0.232
   },
   {
    "teks": "Sementara itu, CV yang satunya baru dibuka, dan",

@@ -17,32 +17,33 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
-   "teks": "Dia sudah tanya lima teman dekatnya. | Jawabannya sama semua, | karena mereka tahu lowongan yang itu-itu saja.",
+   "teks": "Dia sudah tanya lima teman dekatnya. | Jawabannya sama semua, tidak ada, | karena mereka cuma tahu info kerja yang itu-itu saja.",
    "shot": [
     "s04",
     "s05",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
-   "teks": "Temannya coba cara lain. | Dia kirim pesan ke kenalan lama, | yang sudah dua tahun tidak mengobrol.",
+   "teks": "Temannya coba cara lain. | Dia buka kontak lama di HP-nya, | lalu kirim pesan, | ke orang yang sudah dua tahun tidak mengobrol.",
    "shot": [
     "s07",
+    "s07a",
     "s08",
     "s09"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "Siapa yang duluan dapat kerja?",
    "shot": [
     "s10"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "LinkedIn pernah mengujinya, | ke lebih dari dua puluh juta orang, selama lima tahun. | Sebagian disarankan teman dekat, sebagian kenalan jauh.",
@@ -51,7 +52,7 @@
     "s12",
     "s13"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "Hasilnya, kenalan yang tidak terlalu dekat, | lebih sering berujung pekerjaan baru!",
@@ -59,7 +60,7 @@
     "s14",
     "s15"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "Soalnya, teman dekat ada di lingkaran yang sama. | Kenalan jauh membawa kabar dari lingkaran lain.",
@@ -67,7 +68,7 @@
     "s16",
     "s17"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "Ibarat mancing, kolam ini sudah dipancing berlima, | kolam sebelah, ikannya masih banyak.",
@@ -75,24 +76,24 @@
     "s17a",
     "s17b"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
-   "teks": "Tapi jangan orang asing juga. | Yang terbaik itu, kenal sedikit, dan punya beberapa teman yang sama.",
+   "teks": "Tapi jangan orang asing juga, nanti dikira penipu. | Yang terbaik itu, kenal sedikit, dan punya beberapa teman yang sama.",
    "shot": [
     "s18",
     "s19"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
-   "teks": "Jadi, pilih tiga kenalan lama. | Sapa dulu, tanya kabarnya, | baru tanya, di tempatmu ada lowongan?",
+   "teks": "Jadi, pilih tiga kenalan lama. | Sapa dulu, tanya kabarnya, | baru tanya, di tempatmu lagi cari orang?",
    "shot": [
     "s20",
     "s21",
     "s22"
    ],
-   "jeda": 0.12
+   "jeda": 0.182
   },
   {
    "teks": "Temannya sudah mulai kerja hari Senin, sementara",

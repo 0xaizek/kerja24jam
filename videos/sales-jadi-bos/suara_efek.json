@@ -641,6 +641,30 @@
    "bunyi": "pop",
    "g": 0.3,
    "t": 0.4
+  },
+  {
+   "shot": "s05a",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s05a",
+   "bunyi": "pop",
+   "g": 0.3,
+   "t": 0.2
+  },
+  {
+   "shot": "s09a",
+   "bunyi": "whoosh",
+   "g": 0.3,
+   "t": 0
+  },
+  {
+   "shot": "s09a",
+   "bunyi": "bel",
+   "g": 0.25,
+   "t": 0.3
   }
  ]
 }

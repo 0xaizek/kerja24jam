@@ -15,6 +15,7 @@ const kejar = (l, u, d, t) => { LOK.lapangan(); taruh(gw, 0, 0, -1.9); N2.pose({
 export const SHOTS = kaca({
   s16a: (l, u, d, t) => { const c = pegang(M, top, { muka: 'bangga' })(l, u, d, t); K.kantor.visible = K.tunggu.visible = K.lantai.visible = false; LOK.lapangan(); return c; }, s16b: kejar,
 
+  s05a: kerja(M, { muka: 'bangga', kata: 'Enak juga!', ketik: false }), s09a: duo(O, N1, { p: { muka: 'bicara', tangan: 'jelas' }, q: { muka: 'senang' }, lab: [['DIDAMPINGI', 540, 280, 108, .3, 'o']] }),
   s01: l => pembuka(l), s02: (l, u, d) => ({ ...pembuka(l + 2), cam: [.55, 1.6, 3.0], at: [.25, 1.22, -.5], over: g => tulisan(g, [['TIMNYA CUMA NONTON', 540, 290, 80, .2, 'm']], l, d) }), s03: pegang(M, ks, { muka: 'bangga', lab: [['SALES TERBAIK', 540, 260, 98, .2, 'b']] }),
   s04: duo(M, O, { p: { b: ks, muka: 'bangga' }, q: { muka: 'biasa' }, lab: [['BULAN LALU', 540, 280, 100, .1]] }), s05: pegang(M, kb, { muka: 'senang', extra: l => K.confetti(l - .1, 0, 1.8, .2) }), s06: solo(M, { muka: 'bangga', tangan: 'tunjuk', kata: 'Tinggal jualan\nlebih keras!' }),
   s07: solo(O, { lok: 'tunggu', muka: 'senang', tangan: 'lambai', lab: [['BOS TIM SEBELAH', 540, 270, 88, .2, 'o']] }), s08: pegang(O, kj, { lok: 'tunggu', muka: 'biasa' }), s09: bersama([['MENGAJARI TIM', 540, 280, 96, .4, 'o']], O, 'bicara', 'senang'),

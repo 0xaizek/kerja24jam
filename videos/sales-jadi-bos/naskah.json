@@ -20,20 +20,22 @@
    "jeda": 0.12
   },
   {
-   "teks": "Bulan lalu, dia menjual paling banyak, | jadi dia langsung diangkat jadi bos. | Dia pikir, memimpin itu tinggal jualan lebih keras.",
+   "teks": "Bulan lalu, dia menjual paling banyak, | jadi dia langsung diangkat jadi bos. | Kursinya baru, mejanya baru. | Dia pikir, memimpin itu tinggal jualan lebih keras.",
    "shot": [
     "s04",
     "s05",
+    "s05a",
     "s06"
    ],
    "jeda": 0.12
   },
   {
-   "teks": "Di tim sebelah, bos barunya beda. | Jualannya biasa saja, | tapi dia terbiasa kerja bareng dan mengajari orang.",
+   "teks": "Di tim sebelah, bos barunya beda. | Jualannya biasa saja, | tapi dia terbiasa kerja bareng dan mengajari orang. | Kalau ada yang bingung, dia dampingi sampai bisa.",
    "shot": [
     "s07",
     "s08",
-    "s09"
+    "s09",
+    "s09a"
    ],
    "jeda": 0.12
   },
