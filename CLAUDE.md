@@ -12,6 +12,13 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 7. **Preview**: `node tools/render.mjs <nama> video videos/<nama>/preview.mp4 .5`, lalu `~/.short-tinta/Scripts/python.exe tools/cek_ulang.py`. Kirim naskah + preview. TUNGGU persetujuan.
 8. **Final**: perintah yang sama dengan `final.mp4 1`. Periksa `ffprobe`, frame hitam, dan frame macet (`freezedetect`).
 
+## Branding: maskot biru (WAJIB, permintaan Aizek 30 Des 2026)
+- Maskot muncul di SETIAP video: `maskot()` dari `engine3d/tokoh.js`. Ciri: kaus biru muda berkerah tinggi, lambang "i" biru tua di dada, kacamata bulat tebal, alis tebal, rambut hitam disisir ke samping. Jangan ubah cirinya dan jangan beri ciri ini ke tokoh lain.
+- Perannya selalu sudut pandang penonton yang MASIH KELIRU: dia melakukan kesalahan yang dibahas. Tokoh yang benar memakai warna lain (oranye).
+- Dia keliru karena belum tahu, bukan bodoh atau jahat, supaya penonton mau merasa diwakili.
+- Warna data mengikuti tokoh: grafik pihak yang keliru berwarna biru.
+- Periksa di tahap naskah: siapa yang keliru? Kalau bukan maskot, tukar perannya.
+
 ## Pola (Ricks Clips, dipelajari dari gambar dan teks videonya)
 - Detik 0: kejadian paling aneh sudah berlangsung. Tanpa salam, logo, atau judul.
 - Taruhan jelas sebelum detik ke-8. Jawabannya ditahan sampai akhir.
@@ -24,7 +31,7 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh `videos/gaji-20-juta-lukis`. Stickman 3D versi lama di `videos/gaji-20-juta` ditolak.
 - Istilah teori dijelaskan dengan perumpamaan benda nyata, satu benda untuk satu arti, dan artinya ditulis di layar (jangkar = angka pertama, kapal = tawaran gaji). Tunjukkan dua keadaan yang berlawanan.
 - Nominal harus masuk akal untuk karyawan Indonesia (mis. budget Rp5 juta, minta Rp20 juta), bukan angka fantastis.
-- Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (oranye lawan biru), kondisi awal sama, dan hasil yang berbeda.
+- Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (biru = maskot yang keliru, oranye = yang benar), kondisi awal sama, dan hasil yang berbeda.
 
 ## Masuk akal
 - Satuan cm, lantai y=0, y ke atas negatif. Orang 170-175 cm, meja 74, dudukan 46.
