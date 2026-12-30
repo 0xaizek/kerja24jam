@@ -20,8 +20,9 @@ Repo ini membuat Short vertikal 1080x1920 (60-70 dtk) berbahasa Indonesia tentan
 - Ambil polanya saja. Jangan menyalin karakter atau naskah.
 
 ## Gaya gambar
-**Gaya aktif: kartun lukisan 2D** (dipilih lagi oleh Aizek, 30 Des 2026): mesin di `engine/` (Canvas 2D, satuan cm). Contoh terbaru: `videos/gaji-20-juta-lukis`. Jangan isi kunci `mesin` di naskah.json.
-Stickman 3D (`"mesin": "3d"`, `engine3d/`, satuan meter) sudah dicoba di `videos/gaji-20-juta` dan DITOLAK karena gayanya kurang bagus. Pakai hanya kalau Aizek memintanya.
+**Gaya aktif: stickman 3D "kantor kaca"** (30 Des 2026, dari video contoh kiriman Aizek): `"mesin": "3d"`, mesin `engine3d/` (three.js, satuan METER, y ke atas). Contoh: `videos/gaji-20-juta-kantor`. Ciri: kulit krem, mata hitam besar, tangan bulat, baju lengan panjang berwarna polos; HRD perempuan berbaju merah dengan cepol; kantor berdinding kaca dengan ruang tunggu hijau pucat dan kursi oranye, jendela kota, meja kuning; penjelasan di panggung biru nila. Lampu: `kaca`, `biru`, `laut`.
+Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh `videos/gaji-20-juta-lukis`. Stickman 3D versi lama di `videos/gaji-20-juta` ditolak.
+- Istilah teori dijelaskan dengan perumpamaan benda nyata, satu benda untuk satu arti, dan artinya ditulis di layar (jangkar = angka pertama, kapal = tawaran gaji). Tunjukkan dua keadaan yang berlawanan.
 - Nominal harus masuk akal untuk karyawan Indonesia (mis. budget Rp5 juta, minta Rp20 juta), bukan angka fantastis.
 - Bila topiknya pilihan sikap, bandingkan dua tokoh dengan warna tetap (oranye lawan biru), kondisi awal sama, dan hasil yang berbeda.
 
@@ -44,6 +45,8 @@ Stickman 3D (`"mesin": "3d"`, `engine3d/`, satuan meter) sudah dicoba di `videos
 - Layar belah: pakai `belah()` + `garisBelah()`, dan gambar meja di tiap belahan supaya badan tidak terlihat terpotong.
 
 ## Jebakan 3D
+- Tangan baru lebih besar (.07 m): pegang kartu di tepi (x sekitar .25), kalau tidak angkanya tertutup.
+- Label jangan ditaruh di atas papan nama ruangan atau layar kapal; sembunyikan `tunggu.tanda` bila bertabrakan.
 - Dua tokoh berhadapan di layar 9:16: jarak kepala maks 1,4 m, `dua()` di shots.js sudah pas. Kepala menoleh ke kamera sekitar .7 rad.
 - Kartu besar diangkat dengan tangan yang jauh dari kamera, supaya lengan tidak menutupi wajah. Jangkauan lengan hanya .62 m.
 - Kamera di dalam benda (sekat, tangga) membuat layar hitam karena garis tepi digambar dari sisi dalam.

@@ -43,6 +43,9 @@ const akhir = pm({ t: { value: null }, b: { value: null }, vg: { value: .5 }, sa
 void main(){vec3 c=texture2D(t,v).rgb+texture2D(b,v).rgb*.5;c*=ex*tint;float l=dot(c,vec3(.2126,.7152,.0722));c=max(mix(vec3(l),c,sat),0.);c=c*(1.+c*.12)/(1.+c*.32);vec2 q=(v-.5)*vec2(.85,1.);c*=1.-vg*smoothstep(.3,.9,length(q)*1.25);c=pow(clamp(c,0.,1.),vec3(1./2.2));c+=(h(v*913.)-.5)*.018;gl_FragColor=vec4(c,1.);}`);
 export const LAMPU = { // satu setelan per lokasi
   kantor: { s: 0xffe0b0, si: 2.7, a: 0xdfe6ff, b: 0x9a6a48, hi: 1.55, dari: [-.32, .95, .95], bg: 0xe9c9a0, tint: [1.02, 1, .97] },
+  kaca: { s: 0xfff0d8, si: 1.75, a: 0xf2f4ff, b: 0xb8a890, hi: 1.75, dari: [-.45, 1, .8], bg: 0xe9dcc0, tint: [1.01, 1, .98] },
+  biru: { s: 0xfff4e6, si: 1.9, a: 0xe8e8ff, b: 0x6a66c8, hi: 1.6, dari: [-.5, 1, .8], bg: 0x1a1766, tint: [1, 1, 1] },
+  laut: { s: 0xfff2d8, si: 2.0, a: 0xf0f8ff, b: 0x5aa0d0, hi: 1.7, dari: [-.5, 1, .6], bg: 0x9ddcf4, tint: [1, 1, 1] },
   studio: { s: 0xfff0d8, si: 2.5, a: 0xe6ecff, b: 0x7a6a9a, hi: 1.5, dari: [-.5, 1, .8], bg: 0x3d5a80, tint: [1, 1, 1] },
 };
 export function render(t, o) {

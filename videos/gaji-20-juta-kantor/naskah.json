@@ -1,0 +1,109 @@
+{
+ "judul": "Dia Minta 20 Juta, Padahal Budget-nya 5 Juta",
+ "mesin": "3d",
+ "suara": {
+  "mesin": "libra",
+  "nama": "jon",
+  "gaya": "excited",
+  "pace": "fast",
+  "ambil": 5
+ },
+ "jeda": 0.16,
+ "baris": [
+  {
+   "teks": "Pelamar ini minta gaji dua puluh juta. | HRD-nya sampai menyemburkan kopi, | karena anggarannya cuma lima juta!",
+   "shot": [
+    "s01",
+    "s02",
+    "s03"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Lalu masuk pelamar kedua, kemampuannya sama persis. | Ditanya mau gaji berapa, dia cuma menyebut gaji terakhirnya, | empat setengah juta.",
+   "shot": [
+    "s04",
+    "s05",
+    "s06"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Yang satu kelihatan serakah, yang satu ideal. | Jadi, siapa yang dibayar lebih mahal?",
+   "shot": [
+    "s07",
+    "s08"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Pelamar pertama buru-buru bilang, dia cuma bercanda. | Gaji terakhirnya juga empat setengah juta. | Tapi angka dua puluh juta telanjur masuk ke kepala HRD.",
+   "shot": [
+    "s09",
+    "s10",
+    "s11"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Besoknya, dua amplop tawaran datang. | Pelamar kedua dapat lima juta, pas anggaran.",
+   "shot": [
+    "s12",
+    "s13"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Sebelum dibuka, lihat percobaan ini. | Dua ratus enam mahasiswa Amerika jadi tim HRD. | Kandidatnya sama, tapi sebagian mendengar candaan gaji tinggi.",
+   "shot": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Tawaran mereka jadi sembilan persen lebih tinggi!",
+   "shot": [
+    "s17"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Lalu, apa isi amplop satunya? | Lima juta empat ratus lima puluh ribu!",
+   "shot": [
+    "s18",
+    "s19"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Ini efek jangkar. Angka pertama itu jangkarnya, | tawaran gaji itu kapalnya. | Jangkar dilempar ke dua puluh juta, kapalnya ketarik. | Kalau jangkarnya gaji lama, kapalnya ketahan.",
+   "shot": [
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "Tapi jangan asal sebut angka. | Cek dulu gaji pasaran, | lalu sebut angka atas yang masih wajar.",
+   "shot": [
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "jeda": 0.11
+  },
+  {
+   "teks": "HRD tetap merasa menang. | Padahal, angkanya sudah bergeser, sejak",
+   "shot": [
+    "s27",
+    "s28"
+   ],
+   "jeda": 0.03,
+   "sambung": "pelamar ini minta gaji dua puluh juta."
+  }
+ ]
+}
