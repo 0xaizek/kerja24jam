@@ -40,7 +40,7 @@ Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh 
 - Tiap video memuat satu kalimat "Ibarat ..." dengan benda sehari-hari, tepat setelah alasan utamanya.
 - Beberapa video sekaligus: jalankan suara di latar belakang, lalu `bash tools/antre.sh <log suara> <nama...>`. LIHAT `cek/akhir.jpg` sebelum mengirim. Tahap preview hanya boleh dilewati kalau Aizek memintanya.
 - Beberapa video sekaligus dikirim dalam SATU daftar lengkap (video, lokasi file, caption) setelah semuanya selesai, bukan satu per satu.
-- Naskah sekitar 165-175 kata menghasilkan 60 detik. Periksa kata yang salah terdengar di log suara ("lowongan" dan "keras-keras" pernah tidak jelas) dan ganti kalimatnya. `tools/dengar.py` mendengar ulang narasi.
+- Naskah sekitar 150-165 kata menghasilkan 60 detik. Periksa kata yang salah terdengar di log suara ("lowongan" dan "keras-keras" pernah tidak jelas) dan ganti kalimatnya. `tools/dengar.py` mendengar ulang narasi.
 - Nilai grafik memakai ukuran sumber; jangan memberi nama batang yang mengubah arti penelitian (mis. "sebelum/sesudah" untuk perbandingan dua kelompok).
 
 ## Masuk akal
