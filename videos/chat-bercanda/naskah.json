@@ -17,7 +17,7 @@
     "s02",
     "s03"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Bosnya minta laporan direvisi lagi. | Dia balas, siap Bos, besok saya berhenti saja. | Menurut dia, itu jelas bercanda.",
@@ -26,7 +26,7 @@
     "s05",
     "s06"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Temannya dapat revisi yang sama. | Dia juga mau bercanda, | tapi dia datang langsung, sambil senyum.",
@@ -35,7 +35,7 @@
     "s08",
     "s09"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Dua candaan, satu bos. | Meja siapa yang aman?",
@@ -43,7 +43,7 @@
     "s10",
     "s11"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Lihat percobaan ini dulu. | Orang menyampaikan kalimat serius, dan kalimat menyindir, | lewat suara, dan lewat email.",
@@ -52,7 +52,7 @@
     "s13",
     "s14"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Lewat suara, nadanya tertangkap sekitar tujuh puluh lima persen. | Lewat email, cuma lima puluh enam persen!",
@@ -60,14 +60,14 @@
     "s15",
     "s16"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Itu hampir sama saja dengan menebak hasil lempar koin.",
    "shot": [
     "s17"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Ibarat kamu kirim lagu, tapi yang sampai cuma liriknya. | Nadanya tertinggal di kepalamu, dan cuma kamu yang mendengarnya.",
@@ -75,7 +75,7 @@
     "s18",
     "s19"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Jadi, meja siapa yang aman? | Yang bercanda langsung!",
@@ -83,7 +83,7 @@
     "s20",
     "s21"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Kalau lewat chat, tulis maksudmu apa adanya. | Kalau mau bercanda, tunggu sampai ketemu. | Dan kalau ragu, telepon saja dulu sebentar.",
@@ -92,7 +92,7 @@
     "s23",
     "s24"
    ],
-   "jeda": 0.12
+   "jeda": 0.329
   },
   {
    "teks": "Bosnya membaca chat itu dengan sangat serius, makanya",

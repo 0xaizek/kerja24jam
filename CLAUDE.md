@@ -36,6 +36,9 @@ Cadangan: kartun lukisan 2D (`engine/`, satuan cm, tanpa kunci `mesin`), contoh 
 
 ## Kit adegan (mulai dari sini untuk video baru)
 - `engine3d/kit.js` berisi tokoh, lokasi, gerak tangan, raut wajah, dan pembuat adegan: `solo`, `duo`, `trio`, `pegang` (kartu atau `hp`), `wawancara`, `kerja`, `besar`, `batang`, `ramai`. Benda perumpamaan: `motor`, `kucing`, `bolaKaki`, `gawang`, lokasi `LOK.lapangan`.
+- `engine3d/benda.js` berisi benda tambahan: `mejaKecil`, `tangga`, `lampuGantung`, `mik`, `topiPilot`, `headset`, `tanaman`, `telepon` + `TELEPON` (HP di telinga), dan gambar `hati`, `nada`, `cahaya`.
+- Angka di narasi wajib dicek di log suara: "enam puluh enam persen" pernah terdengar 96 persen. Beri kata pengantar ("naik jadi ...") lalu rekam ulang.
+- Motor yang dikendarai: sembunyikan standarnya (`mtr.children.at(-1).visible = false`).
 - Yang wajib dibuat khusus tiap video: `pembuka(tau)` (shot pertama dan terakhir memakai fungsi yang sama) dan adegan perumpamaannya. Contoh ringkas: `videos/kelemahan-perfeksionis/shots.js`.
 - Tiap video memuat satu kalimat "Ibarat ..." dengan benda sehari-hari, tepat setelah alasan utamanya.
 - Beberapa video sekaligus: jalankan suara di latar belakang, lalu `bash tools/antre.sh <log suara> <nama...>`. LIHAT `cek/akhir.jpg` sebelum mengirim. Tahap preview hanya boleh dilewati kalau Aizek memintanya.
